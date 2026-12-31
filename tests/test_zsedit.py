@@ -11,11 +11,11 @@ from pathlib import Path
 from string import Formatter
 from unittest.mock import patch
 
-from zero_sievert.catalog import Catalog
-from zero_sievert.cli import BANNER, LevelFormatter, main
-from zero_sievert.i18n import ARGPARSE_KEYS, SUPPORTED_LANGUAGES
-from zero_sievert.saves import SaveError, add_item, find_saves, write_save
-from zero_sievert.vocabulary import ACTION_NAMES
+from zsedit.catalog import Catalog
+from zsedit.cli import BANNER, LevelFormatter, main
+from zsedit.i18n import ARGPARSE_KEYS, SUPPORTED_LANGUAGES
+from zsedit.saves import SaveError, add_item, find_saves, write_save
+from zsedit.vocabulary import ACTION_NAMES
 
 
 def sample_save() -> dict:
@@ -53,7 +53,7 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(catalog.resolve("rs 25").weapon["ammo"], "ammo_762x51")
 
     def test_catalogues_have_matching_keys(self) -> None:
-        root = Path(__file__).resolve().parents[1] / "src/zero_sievert/locales"
+        root = Path(__file__).resolve().parents[1] / "src/zsedit/locales"
         catalogues = [
             json.loads((root / f"{language}.json").read_text())
             for language in SUPPORTED_LANGUAGES
@@ -100,14 +100,29 @@ class LocalisationTests(unittest.TestCase):
                 self.assertNotIn(f"    {hidden} ", output)
                 self.assertIn(BANNER.splitlines()[0], output)
 
-    def test_portuguese_parser_error_uses_logging_format(self) -> None:
-        stderr = StringIO()
-        with redirect_stderr(stderr), self.assertRaises(SystemExit) as stopped:
-            main(["--language", "pt_BR", "adicionar_item", "parafuso", "abc"])
-        self.assertEqual(stopped.exception.code, 2)
-        output = stderr.getvalue()
-        self.assertIn("Informe um número inteiro", output)
-        self.assertIn("[ERROR] - uso:", output)
+    def test_portuguese_quantity_error_uses_logging_format(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            path.write_text(json.dumps(sample_save()))
+            stderr = StringIO()
+            with (
+                redirect_stderr(stderr),
+                patch("zsedit.cli.running_game", return_value=False),
+            ):
+                code = main(
+                    [
+                        "--language",
+                        "pt_BR",
+                        "adicionar_item",
+                        "parafuso",
+                        "abc",
+                        "--save-file",
+                        str(path),
+                    ]
+                )
+            self.assertEqual(code, 2)
+            self.assertIn("Quantidade inválida", stderr.getvalue())
+            self.assertIn("[ERROR] - Erro:", stderr.getvalue())
 
     def test_formatter_colours_only_when_enabled(self) -> None:
         record = logging.LogRecord("zsedit", logging.INFO, "", 0, "hello", (), None)
@@ -129,7 +144,7 @@ class LocalisationTests(unittest.TestCase):
             stderr = StringIO()
             with (
                 redirect_stderr(stderr),
-                patch("zero_sievert.cli.running_game", return_value=False),
+                patch("zsedit.cli.running_game", return_value=False),
             ):
                 code = main(
                     [
@@ -203,6 +218,75 @@ class SaveTests(unittest.TestCase):
             backups = list(path.parent.glob("save_shared_1.dat.backup-*.bak"))
             self.assertEqual(len(backups), 1)
             self.assertEqual(backups[0].read_text(), original)
+
+    def test_multiple_item_pairs_use_one_backup(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            original = json.dumps(sample_save())
+            path.write_text(original)
+            code = main(
+                [
+                    "--language",
+                    "pt_BR",
+                    "adicionar_item",
+                    "parafuso",
+                    "17",
+                    "lampada",
+                    "2",
+                    "--armazenamento",
+                    "bau",
+                    "--save-file",
+                    str(path),
+                ]
+            )
+            self.assertEqual(code, 0)
+            items = json.loads(path.read_text())["data"]["chest"]["chest_0"]["items"]
+            self.assertEqual(
+                sum(item["quantity"] for item in items if item["item"] == "screw_nut"),
+                17,
+            )
+            self.assertEqual(
+                sum(item["quantity"] for item in items if item["item"] == "bulb"), 2
+            )
+            backups = list(path.parent.glob("save_shared_1.dat.backup-*.bak"))
+            self.assertEqual(len(backups), 1)
+            self.assertEqual(backups[0].read_text(), original)
+
+    def test_invalid_second_pair_does_not_change_save(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            original = json.dumps(sample_save())
+            path.write_text(original)
+            with patch("zsedit.cli.running_game", return_value=False):
+                self.assertEqual(
+                    main(
+                        [
+                            "add_item",
+                            "pillow",
+                            "1",
+                            "bulb",
+                            "bad",
+                            "--save-file",
+                            str(path),
+                        ]
+                    ),
+                    2,
+                )
+            self.assertEqual(path.read_text(), original)
+            self.assertFalse(list(path.parent.glob("*.bak")))
+
+    def test_odd_number_of_item_arguments_does_not_change_save(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            original = json.dumps(sample_save())
+            path.write_text(original)
+            with patch("zsedit.cli.running_game", return_value=False):
+                self.assertEqual(
+                    main(["add_item", "pillow", "1", "bulb", "--save-file", str(path)]),
+                    2,
+                )
+            self.assertEqual(path.read_text(), original)
+            self.assertFalse(list(path.parent.glob("*.bak")))
 
     def test_full_chest_rejects_item_without_editing_save(self) -> None:
         save = sample_save()

@@ -11,7 +11,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from zero_sievert.i18n import tr
+from zsedit.i18n import tr
 
 APP_ID = "1782120"
 SAVE_GLOB = "save_shared_*.dat"

@@ -9,7 +9,7 @@ from dataclasses import dataclass
 from importlib.resources import files
 from typing import Any
 
-from zero_sievert.i18n import tr
+from zsedit.i18n import tr
 
 
 def normalize(text: str) -> str:
@@ -41,7 +41,7 @@ class Catalog:
 
     @classmethod
     def bundled(cls) -> Catalog:
-        resource = files("zero_sievert").joinpath("data/items.json")
+        resource = files("zsedit").joinpath("data/items.json")
         records = json.loads(resource.read_text(encoding="utf-8"))
         definitions = [
             ItemDefinition(

@@ -99,8 +99,7 @@ def main() -> None:
     parser.add_argument(
         "--output",
         type=Path,
-        default=Path(__file__).resolve().parents[1]
-        / "src/zero_sievert/data/items.json",
+        default=Path(__file__).resolve().parents[1] / "src/zsedit/data/items.json",
     )
     args = parser.parse_args()
     records = build_catalog(args.gamedata)

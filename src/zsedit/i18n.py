@@ -8,7 +8,7 @@ from gettext import NullTranslations
 from importlib.resources import files
 from typing import Any
 
-from zero_sievert.vocabulary import ACTION_NAMES
+from zsedit.vocabulary import ACTION_NAMES
 
 SUPPORTED_LANGUAGES = tuple(ACTION_NAMES)
 _language: ContextVar[str] = ContextVar("zsedit_language", default="en_GB")
@@ -68,7 +68,7 @@ def current_language() -> str:
 
 def _translations(language: str) -> NullTranslations:
     if language not in _catalogues:
-        resource = files("zero_sievert").joinpath(f"locales/{language}.json")
+        resource = files("zsedit").joinpath(f"locales/{language}.json")
         messages = json.loads(resource.read_text(encoding="utf-8"))
         _catalogues[language] = JsonTranslations(messages)
     return _catalogues[language]

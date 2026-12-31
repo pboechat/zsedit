@@ -47,7 +47,7 @@ done
 source_dir=""
 if [[ -n "${BASH_SOURCE[0]:-}" && -f "${BASH_SOURCE[0]}" ]]; then
     script_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)"
-    if [[ -f "$script_dir/pyproject.toml" && -d "$script_dir/src/zero_sievert" ]]; then
+    if [[ -f "$script_dir/pyproject.toml" && -d "$script_dir/src/zsedit" ]]; then
         source_dir="$script_dir"
     fi
 fi

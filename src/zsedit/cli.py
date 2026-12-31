@@ -10,8 +10,8 @@ import sys
 from pathlib import Path
 from typing import Sequence
 
-from zero_sievert.catalog import Catalog, CatalogError
-from zero_sievert.i18n import (
+from zsedit.catalog import Catalog, CatalogError, ItemDefinition
+from zsedit.i18n import (
     SUPPORTED_LANGUAGES,
     activate,
     argparse_gettext,
@@ -19,7 +19,7 @@ from zero_sievert.i18n import (
     reset,
     tr,
 )
-from zero_sievert.saves import (
+from zsedit.saves import (
     SaveError,
     add_item,
     find_saves,
@@ -31,13 +31,13 @@ from zero_sievert.saves import (
     set_skill,
     write_save,
 )
-from zero_sievert.vocabulary import (
+from zsedit.vocabulary import (
     ACTION_NAMES,
 )
-from zero_sievert.vocabulary import REPAIR_NAMES as REPAIR_VOCABULARY
-from zero_sievert.vocabulary import SKILL_NAMES as SKILL_VOCABULARY
-from zero_sievert.vocabulary import STORAGE_NAMES as STORAGE_VOCABULARY
-from zero_sievert.vocabulary import (
+from zsedit.vocabulary import REPAIR_NAMES as REPAIR_VOCABULARY
+from zsedit.vocabulary import SKILL_NAMES as SKILL_VOCABULARY
+from zsedit.vocabulary import STORAGE_NAMES as STORAGE_VOCABULARY
+from zsedit.vocabulary import (
     flatten_names,
     names_for,
 )
@@ -110,11 +110,25 @@ def _nonnegative_int(value: str) -> int:
     return number
 
 
-def _positive_int(value: str) -> int:
-    number = _nonnegative_int(value)
-    if number == 0:
-        raise argparse.ArgumentTypeError(tr("errors.positive_required"))
-    return number
+def _item_pairs(
+    values: list[str], catalog: Catalog
+) -> list[tuple[ItemDefinition, int]]:
+    if len(values) % 2:
+        raise SaveError(tr("errors.item_pairs_required"))
+    pairs: list[tuple[ItemDefinition, int]] = []
+    for name, raw_quantity in zip(values[::2], values[1::2]):
+        try:
+            quantity = int(raw_quantity)
+        except ValueError as exc:
+            raise SaveError(
+                tr("errors.invalid_item_quantity", item=name, value=raw_quantity)
+            ) from exc
+        if quantity <= 0:
+            raise SaveError(
+                tr("errors.invalid_item_quantity", item=name, value=raw_quantity)
+            )
+        pairs.append((catalog.resolve(name), quantity))
+    return pairs
 
 
 def _requested_language(argv: Sequence[str]) -> str:
@@ -180,12 +194,11 @@ def build_parser() -> argparse.ArgumentParser:
         return sub
 
     add = action_parser("add_item", tr("help.add_item"))
-    add.add_argument("item", metavar=tr("metavar.item"), help=tr("help.item"))
     add.add_argument(
-        "quantity",
-        metavar=tr("metavar.quantity"),
-        type=_positive_int,
-        help=tr("help.quantity"),
+        "item_quantities",
+        nargs="+",
+        metavar=tr("metavar.item_quantity"),
+        help=tr("help.item_quantities"),
     )
     add.add_argument(
         "--storage",
@@ -311,22 +324,24 @@ def main(argv: Sequence[str] | None = None) -> int:
             original = path.read_bytes()
             save = read_save(path)
             if args.command == "add_item":
-                item = Catalog.bundled().resolve(args.item)
+                pairs = _item_pairs(args.item_quantities, Catalog.bundled())
                 storage = STORAGE_NAMES[args.storage]
-                add_item(
-                    save,
-                    item.id,
-                    args.quantity,
-                    item.stack_max,
-                    storage,
-                    args.chest_index,
-                    item.weapon,
-                )
+                for item, quantity in pairs:
+                    add_item(
+                        save,
+                        item.id,
+                        quantity,
+                        item.stack_max,
+                        storage,
+                        args.chest_index,
+                        item.weapon,
+                    )
                 result = tr(
-                    "output.item_added",
-                    quantity=args.quantity,
-                    name=item.name,
-                    id=item.id,
+                    "output.items_added",
+                    items=", ".join(
+                        f"{quantity} × {item.name} ({item.id})"
+                        for item, quantity in pairs
+                    ),
                     storage=tr(f"storage.{storage}"),
                 )
             elif args.command == "set_money":
