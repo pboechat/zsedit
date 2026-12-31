@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import logging
 import re
@@ -51,7 +52,53 @@ def load_game_json(path: Path) -> dict[str, Any]:
     return json.loads(source)
 
 
+def load_language(path: Path) -> dict[str, str]:
+    if not path.is_file():
+        return {}
+    with path.open(encoding="utf-8-sig", newline="") as source:
+        return {
+            row["Descriptor"]: row["Text"].strip()
+            for row in csv.DictReader(source)
+            if row.get("Descriptor") and row.get("Text", "").strip()
+        }
+
+
+def load_alias_map(path: Path) -> dict[str, list[str]]:
+    if not path.is_file():
+        return {}
+    aliases: dict[str, list[str]] = {}
+    with path.open(encoding="utf-8-sig", newline="") as source:
+        for row in csv.reader(source):
+            if len(row) >= 2:
+                aliases.setdefault(row[0], []).append(row[1])
+    return aliases
+
+
+def translated_name(
+    item_id: str,
+    original_name: str,
+    translations: dict[str, str],
+    alias_map: dict[str, list[str]],
+    english: dict[str, str],
+) -> str | None:
+    # Many item IDs lack a direct translation key; alias_map links their English names to one.
+    english_name = english.get(original_name, original_name)
+    keys = [
+        f"trade.barter.{item_id}",
+        original_name,
+        *alias_map.get(original_name, []),
+        *alias_map.get(english_name, []),
+    ]
+    return next((translations[key] for key in keys if key in translations), None)
+
+
 def build_catalog(game_data: Path) -> list[dict[str, Any]]:
+    languages = game_data.parent / "languages"
+    english = load_language(languages / "english/english.csv")
+    portuguese = load_language(languages / "pt_br/pt_br.csv")
+    if not portuguese:
+        LOGGER.warning("No pt_BR translation found under %s", languages)
+    alias_map = load_alias_map(game_data / "alias_map.csv")
     records: dict[str, dict[str, Any]] = {}
     for path in sorted(game_data.glob("*.json")):
         try:
@@ -66,11 +113,21 @@ def build_catalog(game_data: Path) -> list[dict[str, Any]]:
             basic = value.get("basic")
             if not isinstance(basic, dict) or "stack_max" not in basic:
                 continue
+            original_name = str(basic.get("name", item_id))
+            english_name = (
+                translated_name(item_id, original_name, english, alias_map, english)
+                or original_name
+            )
+            portuguese_name = translated_name(
+                item_id, original_name, portuguese, alias_map, english
+            )
             record: dict[str, Any] = {
                 "id": item_id,
-                "name": str(basic.get("name", item_id)),
+                "name": english_name,
                 "stack_max": int(basic["stack_max"]),
             }
+            if portuguese_name:
+                record["names"] = {"pt_BR": portuguese_name}
             if aliases := ALIASES_PT.get(item_id):
                 record["aliases"] = aliases
             weapon = value.get("weapon") if path.name == "weapon.json" else None
@@ -106,7 +163,13 @@ def main() -> None:
     args.output.write_text(
         json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
-    LOGGER.info("Wrote %s item IDs to %s", len(records), args.output)
+    translated = sum("pt_BR" in record.get("names", {}) for record in records)
+    LOGGER.info(
+        "Wrote %s item IDs (%s with pt_BR names) to %s",
+        len(records),
+        translated,
+        args.output,
+    )
 
 
 if __name__ == "__main__":

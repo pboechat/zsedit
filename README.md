@@ -23,7 +23,9 @@ From a checkout, run `bash install.sh`. The installer creates a virtual environm
 | `list_items` | `[query]` | Searches item IDs and aliases. |
 | `list_saves` | — | Lists detected saves. |
 
-Use `--language en_GB` (default) or `--language pt_BR` before or after an action. Use `--save-file PATH` to select a save. Otherwise, the most recent local save is used, with a Steam Cloud copy as a fallback. The bundled catalogue contains IDs from ZERO Sievert 1.5.2 and English and Portuguese names or aliases. Close the game before editing: an in-game save may overwrite your changes.
+Use `--language en_GB` (default) or `--language pt_BR` before or after an action. Use `--save-file PATH` to select a save. Otherwise, the most recent local save is used, with a Steam Cloud copy as a fallback. The bundled catalogue contains IDs and names from ZERO Sievert 1.5.2, including its Brazilian Portuguese translation; extra aliases cover informal names. Close the game before editing: an in-game save may overwrite your changes.
+
+Refresh the catalogue from an installed game with `python tools/build_catalog.py /path/to/ZS_vanilla/gamedata`.
 
 To add a language, add its keyed message catalogue under `src/zsedit/locales/` and its command names to `src/zsedit/vocabulary.py`.
 

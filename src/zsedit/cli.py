@@ -308,7 +308,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                         tr(
                             "output.item_listing",
                             id=item.id,
-                            name=item.name,
+                            name=item.display_name(current_language()),
                             stack=item.stack_max,
                             aliases=aliases,
                         )
@@ -339,7 +339,7 @@ def main(argv: Sequence[str] | None = None) -> int:
                 result = tr(
                     "output.items_added",
                     items=", ".join(
-                        f"{quantity} × {item.name} ({item.id})"
+                        f"{quantity} × {item.display_name(current_language())} ({item.id})"
                         for item, quantity in pairs
                     ),
                     storage=tr(f"storage.{storage}"),

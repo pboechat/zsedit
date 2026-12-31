@@ -24,7 +24,11 @@ class ItemDefinition:
     name: str
     stack_max: int
     aliases: tuple[str, ...]
+    names: dict[str, str]
     weapon: dict[str, Any] | None = None
+
+    def display_name(self, language: str) -> str:
+        return self.names.get(language, self.name)
 
 
 class CatalogError(Exception):
@@ -36,7 +40,7 @@ class Catalog:
         self.items = {item.id: item for item in definitions}
         self.aliases: dict[str, set[str]] = {}
         for item in definitions:
-            for label in (item.id, item.name, *item.aliases):
+            for label in (item.id, item.name, *item.names.values(), *item.aliases):
                 self.aliases.setdefault(normalize(label), set()).add(item.id)
 
     @classmethod
@@ -49,6 +53,7 @@ class Catalog:
                 name=record["name"],
                 stack_max=record["stack_max"],
                 aliases=tuple(record.get("aliases", [])),
+                names=dict(record.get("names", {})),
                 weapon=record.get("weapon"),
             )
             for record in records
@@ -75,6 +80,6 @@ class Catalog:
             if not needle
             or any(
                 needle in normalize(label)
-                for label in (item.id, item.name, *item.aliases)
+                for label in (item.id, item.name, *item.names.values(), *item.aliases)
             )
         ]

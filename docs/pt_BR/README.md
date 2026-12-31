@@ -23,7 +23,9 @@ Se já clonou o repositório, execute `bash install.sh` nele. O instalador cria 
 | `listar_itens` | `[busca]` | Procura IDs e aliases de itens. |
 | `listar_saves` | — | Lista os saves encontrados. |
 
-Use `--language pt_BR` (ou `--idioma pt_BR`) antes ou depois da ação. O padrão é `en_GB`. Use `--arquivo-save CAMINHO` para escolher um save. Sem essa opção, a ferramenta usa o save local mais recente; uma cópia do Steam Cloud serve como alternativa. O catálogo inclui IDs do ZERO Sievert 1.5.2 e nomes ou aliases em inglês e português. Feche o jogo antes de editar: um salvamento no jogo pode sobrescrever as mudanças.
+Use `--language pt_BR` (ou `--idioma pt_BR`) antes ou depois da ação. O padrão é `en_GB`. Use `--arquivo-save CAMINHO` para escolher um save. Sem essa opção, a ferramenta usa o save local mais recente; uma cópia do Steam Cloud serve como alternativa. O catálogo inclui IDs e nomes do ZERO Sievert 1.5.2, inclusive da tradução brasileira do jogo; aliases extras cobrem nomes informais. Feche o jogo antes de editar: um salvamento no jogo pode sobrescrever as mudanças.
+
+Atualize o catálogo de uma instalação do jogo com `python tools/build_catalog.py /caminho/para/ZS_vanilla/gamedata`.
 
 Para adicionar outro idioma, crie o catálogo de mensagens com chaves em `src/zsedit/locales/` e os nomes de comandos em `src/zsedit/vocabulary.py`.
 

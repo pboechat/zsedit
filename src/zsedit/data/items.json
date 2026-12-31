@@ -3,6 +3,9 @@
     "id": "aa12",
     "name": "CC12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "CC12"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "automatic",
@@ -13,13 +16,19 @@
   },
   {
     "id": "acqua_ossigenata",
-    "name": "hydrogen peroxide",
-    "stack_max": 1
+    "name": "Hydrogen peroxide",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "peróxido de hidrogênio"
+    }
   },
   {
     "id": "adar",
     "name": "APAR",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "APAR"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "semi_automatic",
@@ -35,6 +44,9 @@
     "id": "ak_101",
     "name": "EC 101",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 101"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -51,6 +63,9 @@
     "id": "ak_12",
     "name": "EC 12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 12"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -68,6 +83,9 @@
     "id": "ak_15",
     "name": "EC 15",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 15"
+    },
     "weapon": {
       "ammo": "ammo_762x39",
       "fire_mode": "automatic",
@@ -85,6 +103,9 @@
     "id": "ak_308",
     "name": "EC 308",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 308"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "automatic",
@@ -102,6 +123,9 @@
     "id": "ak_74",
     "name": "EC 74",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 74"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -119,6 +143,9 @@
     "id": "ak_74_voss",
     "name": "Commander Voss EC 74",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Comandante Voss EC 74"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -129,6 +156,9 @@
     "id": "ak_74u_1",
     "name": "EC 74U",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 74U"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -145,6 +175,9 @@
     "id": "ak_9",
     "name": "EC 9",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EC 9"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -162,6 +195,9 @@
     "id": "akm",
     "name": "ECM",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "ECM"
+    },
     "weapon": {
       "ammo": "ammo_762x39",
       "fire_mode": "automatic",
@@ -177,183 +213,291 @@
   },
   {
     "id": "alchool",
-    "name": "alcohol",
-    "stack_max": 1
+    "name": "Alcohol",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "álcool"
+    }
   },
   {
     "id": "ammo_127x55_bp",
     "name": "12.7x55mm BP round",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "Cartucho BP 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_127x55_hp",
     "name": "12.7x55mm HP round",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "Cartucho HP 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_127x55_ps",
     "name": "12.7x55mm PS round",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "Cartucho PS 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_12x70",
     "name": "12x70mm BUCKSHOT",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "12x70 mm CHUMBO"
+    }
   },
   {
     "id": "ammo_12x70_buckshot_ap",
     "name": "12x70mm AP BUCKSHOT",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "12x70mm AP BUCKSHOT"
+    }
   },
   {
     "id": "ammo_12x70_slug",
     "name": "12x70mm SLUG",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "12x70 mm SLUG"
+    }
   },
   {
     "id": "ammo_12x70_slug_ap",
     "name": "12x70mm AP SLUG",
-    "stack_max": 40
+    "stack_max": 40,
+    "names": {
+      "pt_BR": "12x70 mm AP SLUG"
+    }
   },
   {
     "id": "ammo_357",
     "name": ".357 magnum",
-    "stack_max": 50
+    "stack_max": 50,
+    "names": {
+      "pt_BR": "magnum .357"
+    }
   },
   {
     "id": "ammo_45",
     "name": ".45 acp",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": ".45 acp"
+    }
   },
   {
     "id": "ammo_45_ap",
     "name": ".45 acp AP",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": ".45 acp AP"
+    }
   },
   {
     "id": "ammo_45_sub",
     "name": ".45 acp Subsonic",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": ".45 acp Subsonic"
+    }
   },
   {
     "id": "ammo_50bmg_standard",
     "name": ".50 bmg standard",
-    "stack_max": 20
+    "stack_max": 20,
+    "names": {
+      "pt_BR": ".50 BMG padrão"
+    }
   },
   {
     "id": "ammo_545x39",
     "name": "5.45x39mm PS",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,45x39 mm PS"
+    }
   },
   {
     "id": "ammo_545x39_bp",
     "name": "5.45x39mm BP",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,45x39mm BP"
+    }
   },
   {
     "id": "ammo_545x39_bt",
     "name": "5.45x39mm BT",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,45x39 mm BT"
+    }
   },
   {
     "id": "ammo_545x39_horizon",
     "name": "5.45x39mm Horizon",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "Horizon 5,45x39mm"
+    }
   },
   {
     "id": "ammo_545x39_hp",
     "name": "5.45x39mm HP",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,45x39 mm HP"
+    }
   },
   {
     "id": "ammo_545x39_sub",
     "name": "5.45x39mm Subsonic",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,45x39 mm Subsonic"
+    }
   },
   {
     "id": "ammo_556x45",
     "name": "5.56x45mm M855",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,56x45 mm M855"
+    }
   },
   {
     "id": "ammo_556x45_hp",
     "name": "5.56x45mm HP",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,56x45 mm HP"
+    }
   },
   {
     "id": "ammo_556x45_m856a1",
     "name": "5.56x45mm M856A1",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "M856A1 5,56x45 mm"
+    }
   },
   {
     "id": "ammo_556x45_m995",
     "name": "5.56x45mm M995",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,56x45 mm M995"
+    }
   },
   {
     "id": "ammo_556x45_sub",
     "name": "5.56x45mm Subsonic",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "5,56x45 mm Subsonic"
+    }
   },
   {
     "id": "ammo_57x28",
     "name": "5.7x28mm R37",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "5,7x28 mm R37"
+    }
   },
   {
     "id": "ammo_57x28_ss190",
     "name": "5.7x28mm SS190",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "5,7x28 mm SS190"
+    }
   },
   {
     "id": "ammo_57x28_sub",
     "name": "5.7x28mm Subsonic",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "5,7x28 mm Subsonic"
+    }
   },
   {
     "id": "ammo_762x25",
     "name": "7.62x25mm FMJ",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x25 mm FMJ"
+    }
   },
   {
     "id": "ammo_762x25_chemical",
     "name": "7.62x25mm Chemical",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x25mm Químico"
+    }
   },
   {
     "id": "ammo_762x25_pst",
     "name": "7.62x25mm PST",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x25 mm PST"
+    }
   },
   {
     "id": "ammo_762x39",
     "name": "7.62x39mm PS",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x39 mm PS"
+    }
   },
   {
     "id": "ammo_762x39_bp",
     "name": "7.62x39mm BP",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x39 mm BP"
+    }
   },
   {
     "id": "ammo_762x39_hp",
     "name": "7.62x39mm HP",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x39 mm HP"
+    }
   },
   {
     "id": "ammo_762x39_sub",
     "name": "7.62x39mm Subsonic",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x39 mm Subsonic"
+    }
   },
   {
     "id": "ammo_762x51",
     "name": "7.62x51mm M80",
-    "stack_max": 120
+    "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x51 mm M80"
+    }
   },
   {
     "id": "ammo_762x51_hp",
     "name": "7.62x51mm FMJ",
     "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x51 mm FMJ"
+    },
     "aliases": [
       "munição 7.62x51 fmj"
     ]
@@ -362,6 +506,9 @@
     "id": "ammo_762x51_m61",
     "name": "7.62x51mm M61",
     "stack_max": 120,
+    "names": {
+      "pt_BR": "7,62x51 mm M61"
+    },
     "aliases": [
       "munição 7.62x51 m61"
     ]
@@ -369,287 +516,458 @@
   {
     "id": "ammo_762x54R",
     "name": "7.62x54R mm PS",
-    "stack_max": 50
+    "stack_max": 50,
+    "names": {
+      "pt_BR": "7,62x54R mm PS"
+    }
   },
   {
     "id": "ammo_762x54R_snb",
     "name": "7.62x54Rmm SNB",
-    "stack_max": 50
+    "stack_max": 50,
+    "names": {
+      "pt_BR": "7,62x54R mm SNB"
+    }
   },
   {
     "id": "ammo_9x18",
     "name": "9x18mm PS",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "9x18 mm PS"
+    }
   },
   {
     "id": "ammo_9x18_pbm",
     "name": "9x18mm PBM",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "9x18 mm PBM"
+    }
   },
   {
     "id": "ammo_9x19",
     "name": "9x19mm PSO",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "9x19 mm PSO"
+    }
   },
   {
     "id": "ammo_9x19_ap",
     "name": "9x19mm AP",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "9x19 mm AP"
+    }
   },
   {
     "id": "ammo_9x19_sub",
     "name": "9x19mm Subsonic",
-    "stack_max": 200
+    "stack_max": 200,
+    "names": {
+      "pt_BR": "9x19 mm Subsonic"
+    }
   },
   {
     "id": "ammo_9x39",
     "name": "9x39mm SP-5",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "9x39 mm SP-5"
+    }
   },
   {
     "id": "ammo_9x39_bp",
     "name": "9x39mm BP",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "9x39 mm BP"
+    }
   },
   {
     "id": "ammo_9x39_pab",
     "name": "9x39mm PAB-9",
-    "stack_max": 150
+    "stack_max": 150,
+    "names": {
+      "pt_BR": "PAB-9 9x39mm"
+    }
   },
   {
     "id": "ammo_pack_127x55_bp",
     "name": "Container - 12.7x55mm BP round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Cartucho BP 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_pack_127x55_hp",
     "name": "Container - 12.7x55mm HP round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Cartucho HP 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_pack_127x55_ps",
     "name": "Container - 12.7x55mm PS round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Cartucho PS 12,7x55 mm"
+    }
   },
   {
     "id": "ammo_pack_12x70",
     "name": "Container - 12x70mm BUCKSHOT",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 12x70 mm CHUMBO"
+    }
   },
   {
     "id": "ammo_pack_12x70_buckshot_ap",
     "name": "Container - 12x70mm AP BUCKSHOT",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 12x70 mm AP BUCKSHOT"
+    }
   },
   {
     "id": "ammo_pack_12x70_slug",
     "name": "Container - 12x70mm SLUG",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 12x70 mm SLUG"
+    }
   },
   {
     "id": "ammo_pack_12x70_slug_ap",
     "name": "Container - 12x70mm AP SLUG",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 12x70 mm AP SLUG"
+    }
   },
   {
     "id": "ammo_pack_45",
     "name": "Container - .45 acp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - .45 acp"
+    }
   },
   {
     "id": "ammo_pack_45_ap",
     "name": "Container - .45 acp AP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - .45 acp AP"
+    }
   },
   {
     "id": "ammo_pack_45_sub",
     "name": "Container - .45 acp Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - .45 acp Subsonic"
+    }
   },
   {
     "id": "ammo_pack_50_bmg",
     "name": "Container - .50 BMG",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - .50 BMG"
+    }
   },
   {
     "id": "ammo_pack_545x39",
     "name": "Container - 5.45x39mm PS",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm PS"
+    }
   },
   {
     "id": "ammo_pack_545x39_bp",
     "name": "Container - 5.45x39mm BP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm BP"
+    }
   },
   {
     "id": "ammo_pack_545x39_bt",
     "name": "Container - 5.45x39mm BT",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm BT"
+    }
   },
   {
     "id": "ammo_pack_545x39_horizon",
     "name": "Container - 5.45x39mm Horizon",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm Horizon"
+    }
   },
   {
     "id": "ammo_pack_545x39_hp",
     "name": "Container - 5.45x39mm HP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm HP"
+    }
   },
   {
     "id": "ammo_pack_545x39_sub",
     "name": "Container - 5.45x39mm Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,45x39 mm Subsonic"
+    }
   },
   {
     "id": "ammo_pack_556x45",
     "name": "Container - 5.56x45mm M855",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,56x45 mm M855"
+    }
   },
   {
     "id": "ammo_pack_556x45_hp",
     "name": "Container - 5.56x45mm HP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,56x45 mm HP"
+    }
   },
   {
     "id": "ammo_pack_556x45_m856a1",
     "name": "Container - 5.56x45mm M856A1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - M856A1 5,56x45 mm"
+    }
   },
   {
     "id": "ammo_pack_556x45_m995",
     "name": "Container - 5.56x45mm M995",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,56x45 mm M995"
+    }
   },
   {
     "id": "ammo_pack_556x45_sub",
     "name": "Container - 5.56x45mm Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,56x45 mm Subsonic"
+    }
   },
   {
     "id": "ammo_pack_57x28",
     "name": "Container - 5.7x28mm R37",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,7x28 mm R37"
+    }
   },
   {
     "id": "ammo_pack_57x28_ss190",
     "name": "Container - 5.7x28mm SS190",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,7x28 mm SS190"
+    }
   },
   {
     "id": "ammo_pack_57x28_sub",
     "name": "Container - 5.7x28mm Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 5,7x28 mm Subsonic"
+    }
   },
   {
     "id": "ammo_pack_762x25",
     "name": "Container - 7.62x25mm FMJ",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x25 mm FMJ"
+    }
   },
   {
     "id": "ammo_pack_762x25_chemical",
     "name": "Container - 7.62x25mm Chemical",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x25 mm Químico"
+    }
   },
   {
     "id": "ammo_pack_762x25_pst",
     "name": "Container - 7.62x25mm PST",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x25 mm PST"
+    }
   },
   {
     "id": "ammo_pack_762x39",
     "name": "Container - 7.62x39mm PS",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x39 mm PS"
+    }
   },
   {
     "id": "ammo_pack_762x39_bp",
     "name": "Container - 7.62x39mm BP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x39 mm BP"
+    }
   },
   {
     "id": "ammo_pack_762x39_hp",
     "name": "Container - 7.62x39mm HP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x39 mm HP"
+    }
   },
   {
     "id": "ammo_pack_762x39_sub",
     "name": "Container - 7.62x39mm Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x39 mm Subsonic"
+    }
   },
   {
     "id": "ammo_pack_762x51",
     "name": "Container - 7.62x51mm M80",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x51 mm M80"
+    }
   },
   {
     "id": "ammo_pack_762x51_hp",
     "name": "Container - 7.62x51mm FMJ",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x51 mm FMJ"
+    }
   },
   {
     "id": "ammo_pack_762x51_m61",
     "name": "Container - 7.62x51mm M61",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x51 mm M61"
+    }
   },
   {
     "id": "ammo_pack_762x54R",
     "name": "Container - 7.62x54R mm PS",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x54R mm PS"
+    }
   },
   {
     "id": "ammo_pack_762x54R_snb",
     "name": "Container - 7.62x54Rmm SNB",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 7,62x54R mm SNB"
+    }
   },
   {
     "id": "ammo_pack_9x18",
     "name": "Container - 9x18mm PS",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x18 mm PS"
+    }
   },
   {
     "id": "ammo_pack_9x18_pbm",
     "name": "Container - 9x18mm PBM",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x18 mm PBM"
+    }
   },
   {
     "id": "ammo_pack_9x19",
     "name": "Container - 9x19mm PSO",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x19 mm PSO"
+    }
   },
   {
     "id": "ammo_pack_9x19_ap",
     "name": "Container - 9x19mm AP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x19 mm AP"
+    }
   },
   {
     "id": "ammo_pack_9x19_sub",
     "name": "Container - 9x19mm Subsonic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x19 mm Subsonic"
+    }
   },
   {
     "id": "ammo_pack_9x39",
     "name": "Container - 9x39mm SP-5",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x39 mm SP-5"
+    }
   },
   {
     "id": "ammo_pack_9x39_bp",
     "name": "Container - 9x39mm BP",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - 9x39 mm BP"
+    }
   },
   {
     "id": "ammo_pack_9x39_pab",
     "name": "Container - 9x39mm PAB-9",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - PAB-9 9x39mm"
+    }
   },
   {
     "id": "anti_bleed_gel",
     "name": "Anti bleed gel",
-    "stack_max": 3
+    "stack_max": 3,
+    "names": {
+      "pt_BR": "Gel coagulante"
+    }
   },
   {
     "id": "aps",
     "name": "ETS",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "ETS"
+    },
     "weapon": {
       "ammo": "ammo_9x18",
       "fire_mode": "automatic",
@@ -659,197 +977,314 @@
   {
     "id": "armor_arman",
     "name": "Arman suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje do Arman"
+    }
   },
   {
     "id": "armor_bandit_1",
     "name": "Bandit B01 armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de bandido B01"
+    }
   },
   {
     "id": "armor_bandit_2",
     "name": "Bandit B02 armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de bandido B02"
+    }
   },
   {
     "id": "armor_bandit_3",
     "name": "Bandit B03 armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de bandido B03"
+    }
   },
   {
     "id": "armor_bandit_4",
     "name": "Bandit B04 armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de bandido B04"
+    }
   },
   {
     "id": "armor_bandit_5",
     "name": "Bandit B05 scrap armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura reciclada B05 de bandido"
+    }
   },
   {
     "id": "armor_bandit_6",
     "name": "Bandit B06 scrap armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura reciclada B06 de bandido"
+    }
   },
   {
     "id": "armor_bandit_7",
     "name": "Bandit B07 long coat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Casaco longo B07 de bandido"
+    }
   },
   {
     "id": "armor_boss_city",
     "name": "Valentin armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Valentin"
+    }
   },
   {
     "id": "armor_boss_condo",
     "name": "Dvornik armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Dvornik"
+    }
   },
   {
     "id": "armor_bulletproof",
     "name": "Bulletproof vest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Colete à prova de balas"
+    }
   },
   {
     "id": "armor_end_game",
     "name": "Mutated crystal armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de cristal mutante"
+    }
   },
   {
     "id": "armor_faction1_0",
     "name": "Military AFZ-1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "AFZ-1 Militar"
+    }
   },
   {
     "id": "armor_faction1_1",
     "name": "Military AFZ-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "AFZ-2 Militar"
+    }
   },
   {
     "id": "armor_faction1_2",
     "name": "Military AFZ-3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "AFZ-3 Militar"
+    }
   },
   {
     "id": "armor_faction1_cyclops",
     "name": "Military Cyclops suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje militar Ciclope"
+    }
   },
   {
     "id": "armor_faction1_hazard",
     "name": "Military AFZ-N hazard suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje de proteção AFZ-N militar"
+    }
   },
   {
     "id": "armor_faction1_heavy",
     "name": "Military AFZ-H heavy plate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura pesada AFZ-H militar"
+    }
   },
   {
     "id": "armor_faction1_recon",
     "name": "Military AFZ-R recon rig",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Equipamento de reconhecimento AFZ-R militar"
+    }
   },
   {
     "id": "armor_faction1_standard_0",
     "name": "Military AFZ-0",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "AFZ-0 Militar"
+    }
   },
   {
     "id": "armor_faction2_0",
     "name": "Crimson CPR-1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "CPR-1 Carmesim"
+    }
   },
   {
     "id": "armor_faction2_1",
     "name": "Crimson CPR-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "CPR-2 Carmesim"
+    }
   },
   {
     "id": "armor_faction2_2",
     "name": "Crimson CPR-3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "CPR-3 Carmesim"
+    }
   },
   {
     "id": "armor_faction2_cyclops",
     "name": "Crimson Cyclops suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje Carmesim Ciclope"
+    }
   },
   {
     "id": "armor_faction2_hazard",
     "name": "Crimson CPR-N hazard suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje de proteção CPR-N Carmesim"
+    }
   },
   {
     "id": "armor_faction2_heavy",
     "name": "Crimson CPR-H heavy plate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura pesada CPR-H Carmesim"
+    }
   },
   {
     "id": "armor_faction2_recon",
     "name": "Crimson CPR-R recon rig",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Equipamento de reconhecimento CPR-R Carmesim"
+    }
   },
   {
     "id": "armor_faction2_standard_0",
     "name": "Crimson CPR-0",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "CPR-0 Carmesim"
+    }
   },
   {
     "id": "armor_ghillie",
     "name": "Ghillie suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje camuflado Ghillie"
+    }
   },
   {
     "id": "armor_horizon",
     "name": "Horizon suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje Horizon"
+    }
   },
   {
     "id": "armor_horizon_boss",
     "name": "Commander Voss suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje do Comandante Voss"
+    }
   },
   {
     "id": "armor_hunter",
     "name": "Hunter armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de caçador"
+    }
   },
   {
     "id": "armor_killa",
-    "name": "Kibba armour",
-    "stack_max": 1
+    "name": "Kibba armor",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Kibba"
+    }
   },
   {
     "id": "armor_killa_2",
-    "name": "Kibba armour",
-    "stack_max": 1
+    "name": "Kibba armor",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Kibba"
+    }
   },
   {
     "id": "armor_lazar",
     "name": "Lazar armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Lazar"
+    }
   },
   {
     "id": "armor_loner_0",
     "name": "Standard XTU-0",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "XTU-0 Padrão"
+    }
   },
   {
     "id": "armor_loner_1",
     "name": "Standard XTU-1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "XTU-1 Padrão"
+    }
   },
   {
     "id": "armor_loner_2",
     "name": "Standard XTU-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "XTU-2 Padrão"
+    }
   },
   {
     "id": "armor_loner_3",
     "name": "Standard XTU-3",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "XTU-3 Padrão"
+    },
     "aliases": [
       "armadura xtu 3"
     ]
@@ -857,142 +1292,226 @@
   {
     "id": "armor_loner_coat",
     "name": "Standard XTU-C long coat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Casaco longo XTU-C padrão"
+    }
   },
   {
     "id": "armor_loner_cyclops",
     "name": "Standard Cyclops suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje padrão Ciclope"
+    }
   },
   {
     "id": "armor_loner_heavy",
     "name": "Standard XTU-H heavy plate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura pesada XTU-H padrão"
+    }
   },
   {
     "id": "armor_loner_recon",
     "name": "Standard XTU-R recon rig",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Equipamento de reconhecimento XTU-R padrão"
+    }
   },
   {
     "id": "armor_m_1",
     "name": "00PZCX armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura 00PZCX"
+    }
   },
   {
     "id": "armor_m_2",
     "name": "20PZCX armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura 20PZCX"
+    }
   },
   {
     "id": "armor_m_3",
     "name": "99PZCX armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura 99PZCX"
+    }
   },
   {
     "id": "armor_natale",
     "name": "santa claus costume",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "traje de papai noel"
+    }
   },
   {
     "id": "armor_novice",
     "name": "Standard armor CP-00",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura padrão CP-00"
+    }
   },
   {
     "id": "armor_orel",
     "name": "Orel armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Orel"
+    }
   },
   {
     "id": "armor_police",
     "name": "Police armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de polícia"
+    }
   },
   {
     "id": "armor_pumpkin",
     "name": "Pumpkin armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura de abóbora"
+    }
   },
   {
     "id": "armor_rotking",
     "name": "Rotking Armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura do Rotking"
+    }
   },
   {
     "id": "armor_scientist_1",
     "name": "Scientist F00K-0",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cientista F00K-0"
+    }
   },
   {
     "id": "armor_scientist_2",
     "name": "Scientist F00K-1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cientista F00K-1"
+    }
   },
   {
     "id": "armor_scientist_3",
     "name": "Scientist F00K-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cientista F00K-2"
+    }
   },
   {
     "id": "armor_scientist_hazard",
     "name": "Scientist F00K-N hazard suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje de proteção F00K-N de cientista"
+    }
   },
   {
     "id": "armor_seva",
     "name": "SEVA Suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje SEVA"
+    }
   },
   {
     "id": "armor_un_1",
-    "name": "NU01 Armor ",
-    "stack_max": 1
+    "name": "NU01 Armor",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura NU01"
+    }
   },
   {
     "id": "armor_un_2",
-    "name": "NU02 Armor ",
-    "stack_max": 1
+    "name": "NU02 Armor",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura NU02"
+    }
   },
   {
     "id": "armor_un_3",
-    "name": "NU03 Armor ",
-    "stack_max": 1
+    "name": "NU03 Armor",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura NU03"
+    }
   },
   {
     "id": "armor_watcher_0",
     "name": "Armor WA-0",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura WA-0"
+    }
   },
   {
     "id": "armor_watcher_1",
     "name": "Armor WA-1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura WA-1"
+    }
   },
   {
     "id": "armor_watcher_2",
     "name": "Armor WA-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura WA-2"
+    }
   },
   {
     "id": "armor_watcher_3",
     "name": "Armor WA-3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Armadura WA-3"
+    }
   },
   {
     "id": "armor_watcher_cyclops",
     "name": "WA Cyclops suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje Ciclope VI"
+    }
   },
   {
     "id": "armor_watcher_devil",
     "name": "WA Devil suit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Traje WA Diabo"
+    }
   },
   {
     "id": "as_val",
     "name": "ZZ VEL",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "ZZ VEL"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -1008,6 +1527,9 @@
     "id": "ash12",
     "name": "Sha-12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Sha-12"
+    },
     "weapon": {
       "ammo": "ammo_127x55_ps",
       "fire_mode": "automatic",
@@ -1022,6 +1544,9 @@
     "id": "aug",
     "name": "OUG",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "OUG"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -1037,6 +1562,9 @@
     "id": "aug_9x19",
     "name": "OUG 9x19mm",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "OUG 9x19mm"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "automatic",
@@ -1052,6 +1580,9 @@
     "id": "avt_40",
     "name": "ATV-40",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "ATV-40"
+    },
     "weapon": {
       "ammo": "ammo_762x54R",
       "fire_mode": "automatic",
@@ -1063,127 +1594,202 @@
   {
     "id": "backpack1",
     "name": "Backpack 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila 1"
+    }
   },
   {
     "id": "backpack10",
     "name": "Military standard backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila militar padrão"
+    }
   },
   {
     "id": "backpack11",
     "name": "Military high capacity backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila militar de alta capacidade"
+    }
   },
   {
     "id": "backpack13",
     "name": "BCK Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila BCK"
+    }
   },
   {
     "id": "backpack14",
     "name": "TRF Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila TRF"
+    }
   },
   {
     "id": "backpack15",
     "name": "PTQ Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila PTQ"
+    }
   },
   {
     "id": "backpack2",
     "name": "RTU Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila RTU"
+    }
   },
   {
     "id": "backpack3",
     "name": "RTU-000 Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila RTU-000"
+    }
   },
   {
     "id": "backpack4",
     "name": "SZX-100 Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila SZX-100"
+    }
   },
   {
     "id": "backpack5",
     "name": "HFY Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila HFY"
+    }
   },
   {
     "id": "backpack6",
     "name": "TQ001 Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila TQ001"
+    }
   },
   {
     "id": "backpack7",
     "name": "EXE Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila EXE"
+    }
   },
   {
     "id": "backpack8",
     "name": "ZXOP-500 Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila ZXOP-500"
+    }
   },
   {
     "id": "backpack9",
     "name": "School bag",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila escolar"
+    }
   },
   {
     "id": "backpack_cc_1",
     "name": "Backpack CC-01",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila CC-01"
+    }
   },
   {
     "id": "backpack_cc_2",
     "name": "Backpack CC-02",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila CC-02"
+    }
   },
   {
     "id": "backpack_cc_3",
     "name": "Backpack CC-03",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila CC-03"
+    }
   },
   {
     "id": "backpack_end_game",
     "name": "Crystal backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila de cristal"
+    }
   },
   {
     "id": "backpack_ga_1",
     "name": "Backpack GA-01",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila GA-01"
+    }
   },
   {
     "id": "backpack_ga_2",
     "name": "Backpack GA-02",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila GA-02"
+    }
   },
   {
     "id": "backpack_ga_3",
     "name": "Backpack GA-03",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila GA-03"
+    }
   },
   {
     "id": "backpack_santa",
     "name": "Santa's Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila do Papai Noel"
+    }
   },
   {
     "id": "backpack_small",
     "name": "Backpack small",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila pequena"
+    }
   },
   {
     "id": "backpack_un",
     "name": "NU Backpack",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila NU"
+    }
   },
   {
     "id": "bandage",
     "name": "Bandage",
     "stack_max": 4,
+    "names": {
+      "pt_BR": "Atadura"
+    },
     "aliases": [
       "bandagem"
     ]
@@ -1191,17 +1797,26 @@
   {
     "id": "bandage_military",
     "name": "Military bandage",
-    "stack_max": 2
+    "stack_max": 2,
+    "names": {
+      "pt_BR": "Atadura militar"
+    }
   },
   {
     "id": "bandage_sterilizzata",
-    "name": "Sterilised bandage",
-    "stack_max": 4
+    "name": "Sterilized bandage",
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Atadura esterilizada"
+    }
   },
   {
     "id": "barret_m82",
     "name": "Carret N82",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Carret N82"
+    },
     "weapon": {
       "ammo": "ammo_50bmg_standard",
       "fire_mode": "bolt_action",
@@ -1213,317 +1828,506 @@
   {
     "id": "base_ammo_1",
     "name": "Building kit: ammo 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: munição 1"
+    }
   },
   {
     "id": "base_ammo_2",
     "name": "Building kit: ammo 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: munição 2"
+    }
   },
   {
     "id": "base_ammo_3",
     "name": "Building kit: ammo 3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: munição 3"
+    }
   },
   {
     "id": "base_ammo_4",
     "name": "Building kit: ammo 4",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: munição 4"
+    }
   },
   {
     "id": "base_bed_1",
     "name": "Building kit: Bedroom 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: quarto 1"
+    }
   },
   {
     "id": "base_bed_2",
     "name": "Building kit: Bedroom 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: quarto 2"
+    }
   },
   {
     "id": "base_forge_1",
     "name": "Building kit: forge 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: forja 1"
+    }
   },
   {
     "id": "base_forge_2",
     "name": "Building kit: forge 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: forja 2"
+    }
   },
   {
     "id": "base_forge_3",
     "name": "Building kit: forge 3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: forja 3"
+    }
   },
   {
     "id": "base_forge_4",
     "name": "Building kit: forge 4",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: forja 4"
+    }
   },
   {
     "id": "base_garden_1",
     "name": "Building kit: garden 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: jardim 1"
+    }
   },
   {
     "id": "base_garden_2",
     "name": "Building kit: garden 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: jardim 2"
+    }
   },
   {
     "id": "base_gym_1",
     "name": "Building kit: gym 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: academia 1"
+    }
   },
   {
     "id": "base_gym_2",
     "name": "Building kit: gym 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: academia 2"
+    }
   },
   {
     "id": "base_infirmary_1",
     "name": "Building kit: Infirmary 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: enfermaria 1"
+    }
   },
   {
     "id": "base_infirmary_2",
     "name": "Building kit: Infirmary 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: enfermaria 2"
+    }
   },
   {
     "id": "base_infirmary_3",
     "name": "Building kit: Infirmary 3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: Enfermaria 3"
+    }
   },
   {
     "id": "base_infirmary_4",
     "name": "Building kit: Infirmary 4",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: Enfermaria 4"
+    }
   },
   {
     "id": "base_kitchen_1",
     "name": "Building kit: kitchen 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: cozinha 1"
+    }
   },
   {
     "id": "base_kitchen_2",
     "name": "Building kit: kitchen 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: cozinha 2"
+    }
   },
   {
     "id": "base_radio_station_1",
     "name": "Building kit: Radio station 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: estação de rádio 1"
+    }
   },
   {
     "id": "base_radio_station_2",
     "name": "Building kit: Radio station 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: estação de rádio 2"
+    }
   },
   {
     "id": "base_recycling_1",
     "name": "Building kit: recycling 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: reciclagem 1"
+    }
   },
   {
     "id": "base_recycling_2",
     "name": "Building kit: recycling 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: reciclagem 2"
+    }
   },
   {
     "id": "base_scavenger_1",
     "name": "Building kit: scavenger 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: catador 1"
+    }
   },
   {
     "id": "base_scavenger_2",
     "name": "Building kit: scavenger 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: catador 2"
+    }
   },
   {
     "id": "base_shooting_range_1",
     "name": "Building kit: shooting range 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: estande de tiro 1"
+    }
   },
   {
     "id": "base_shooting_range_2",
     "name": "Building kit: shooting range 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: estande de tiro 2"
+    }
   },
   {
     "id": "base_storage_1",
     "name": "Building kit: storage 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: depósito 1"
+    }
   },
   {
     "id": "base_storage_2",
     "name": "Building kit: storage 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: depósito 2"
+    }
   },
   {
     "id": "base_storage_3",
     "name": "Building kit: storage 3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: depósito 3"
+    }
   },
   {
     "id": "base_storage_4",
     "name": "Building kit: storage 4",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: depósito 4"
+    }
   },
   {
     "id": "base_storage_use",
     "name": "Single use storage kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de armazenamento único"
+    }
   },
   {
     "id": "base_workshop_1",
     "name": "Building kit: workshop 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: oficina 1"
+    }
   },
   {
     "id": "base_workshop_2",
     "name": "Building kit: workshop 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de construção: oficina 2"
+    }
   },
   {
     "id": "battery",
     "name": "AAA battery",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Pilha AAA"
+    }
   },
   {
     "id": "blink_artiglio",
-    "name": "blink's claw",
-    "stack_max": 1
+    "name": "Blink's claw",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "garra de blink"
+    }
   },
   {
     "id": "blue_cigarettes",
     "name": "Wilfon Cigarette",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Cigarro wilfon"
+    }
   },
   {
     "id": "boar_fang",
-    "name": "boar tusk",
-    "stack_max": 1
+    "name": "Boar tusk",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "presa de javali"
+    }
   },
   {
     "id": "boar_meat",
     "name": "boar meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "carne de javali"
+    }
   },
   {
     "id": "boar_pelt",
     "name": "Boar pelt",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pele de javali"
+    }
   },
   {
     "id": "bolt_cutter",
     "name": "Bolt cutter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cortador de cadeados"
+    }
   },
   {
     "id": "book_cardio",
     "name": "Book cardio",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de cardio"
+    }
   },
   {
     "id": "book_cardio_r",
     "name": "Respec Book cardio",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de cardio"
+    }
   },
   {
     "id": "book_charisma",
     "name": "Book charisma",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de carisma"
+    }
   },
   {
     "id": "book_charisma_r",
     "name": "Respec Book charisma",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de carisma"
+    }
   },
   {
     "id": "book_cooking",
     "name": "Book cooking",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de culinária"
+    }
   },
   {
     "id": "book_cooking_r",
     "name": "Respec Book cooking",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de culinária"
+    }
   },
   {
     "id": "book_craftmanship",
     "name": "Book craftmanship",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de artesanato"
+    }
   },
   {
     "id": "book_gunsmith",
     "name": "Book gunsmith",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro do armeiro"
+    }
   },
   {
     "id": "book_gunsmith1",
     "name": "Basic gunsmith book",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro básico do armeiro"
+    }
   },
   {
     "id": "book_gunsmith2",
     "name": "Advanced gunsmith book",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro avançado do armeiro"
+    }
   },
   {
     "id": "book_gunsmith_r",
     "name": "Respec Book gunsmith",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de armeiro"
+    }
   },
   {
     "id": "book_medicine",
     "name": "Book medicine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de medicina"
+    }
   },
   {
     "id": "book_medicine_r",
     "name": "Respec Book medicine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de medicina"
+    }
   },
   {
     "id": "book_shooting",
     "name": "Book shooting",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro do atirador"
+    }
   },
   {
     "id": "book_shooting_r",
     "name": "Respec Book shooting",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de atirador"
+    }
   },
   {
     "id": "book_style",
     "name": "Book style",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de estilo"
+    }
   },
   {
     "id": "book_style_r",
     "name": "Respec Book style",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro de redefinição de estilo"
+    }
   },
   {
     "id": "bracelet_gold",
     "name": "Golden Bracelet",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bracelete dourado"
+    }
   },
   {
     "id": "bracelet_silver",
     "name": "Silver Bracelet",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bracelete prateado"
+    }
   },
   {
     "id": "brandy_armenian",
-    "name": "item.name.brandy_armenian",
-    "stack_max": 1
+    "name": "Five-Star Armenian Brandy",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Conhaque armênio cinco estrelas"
+    }
   },
   {
     "id": "bread",
     "name": "Bread",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão"
+    },
     "aliases": [
       "pão"
     ]
@@ -1531,12 +2335,18 @@
   {
     "id": "bread_rotten",
     "name": "Rotten Bread",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão mofado"
+    }
   },
   {
     "id": "bulb",
     "name": "Bulb",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Lâmpada"
+    },
     "aliases": [
       "lampada",
       "lâmpada"
@@ -1545,347 +2355,554 @@
   {
     "id": "butter",
     "name": "Butter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Manteiga"
+    }
   },
   {
     "id": "camera_crimson_quest",
     "name": "CCTV camera",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Câmera CCTV"
+    }
   },
   {
     "id": "canned_beans",
     "name": "Canned beans",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Feijão enlatado"
+    }
   },
   {
     "id": "car_battery",
-    "name": "car battery",
-    "stack_max": 1
+    "name": "Car battery",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "bateria de carro"
+    }
   },
   {
     "id": "carbone",
-    "name": "charcoal",
-    "stack_max": 10
+    "name": "Charcoal",
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "carvão"
+    }
   },
   {
     "id": "cassette_elektrobear_breakdown",
     "name": "Cassette - Breakdown",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Breakdown"
+    }
   },
   {
     "id": "cassette_elektrobear_crystallize",
     "name": "Cassette - Crystallize",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Crystallize"
+    }
   },
   {
     "id": "cassette_elektrobear_floaty",
     "name": "Cassette - Floaty",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Floaty"
+    }
   },
   {
     "id": "cassette_elektrobear_hypnotic",
     "name": "Cassette - Hypnotic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Hypnotic"
+    }
   },
   {
     "id": "cassette_elektrobear_intermission",
     "name": "Cassette - Intermission",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Intermission"
+    }
   },
   {
     "id": "cassette_elektrobear_lightsout",
     "name": "Cassette - Lights Out",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Lights Out"
+    }
   },
   {
     "id": "cassette_elektrobear_sewagewaterfalls",
     "name": "Cassette - Sewage Waterfalls",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Sewage Waterfalls"
+    }
   },
   {
     "id": "cassette_elektrobear_whispers",
     "name": "Cassette - Whispers",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Whispers"
+    }
   },
   {
     "id": "cassette_fattyk_dabbedout",
     "name": "Cassette - Dabbedout",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Dabbedout"
+    }
   },
   {
     "id": "cassette_fattyk_echoesintheash",
     "name": "Cassette - Echoes in the Ash",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Echoes in the Ash"
+    }
   },
   {
     "id": "cassette_igor_appletree",
     "name": "Cassette - Apple Tree",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Apple Tree"
+    }
   },
   {
     "id": "cassette_igor_lovelyday",
     "name": "Cassette - Lovely Day",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Lovely Day"
+    }
   },
   {
     "id": "cassette_igor_mondayblues",
     "name": "Cassette - Monday Blues",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Monday Blues"
+    }
   },
   {
     "id": "cassette_igor_theclassic",
     "name": "Cassette - The Classic",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - The Classic"
+    }
   },
   {
     "id": "cassette_igor_thesecret",
     "name": "Cassette - The Secret",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - The Secret"
+    }
   },
   {
     "id": "cassette_igor_windowglance",
     "name": "Cassette - Window Glance",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Window Glance"
+    }
   },
   {
     "id": "cassette_kyle_campfire_guitar",
     "name": "Cassette - My Home, The Zone",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - My Home, The Zone"
+    }
   },
   {
     "id": "cassette_main_menu_1",
     "name": "Cassette - Lonely Guitar",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Lonely Guitar"
+    }
   },
   {
     "id": "cassette_main_menu_2",
     "name": "Cassette - Zero Sievert OST",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Zero Sievert OST"
+    }
   },
   {
     "id": "cassette_mrjunk_downinjunktown",
     "name": "Cassette - Down in Junktown",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Down in Junktown"
+    }
   },
   {
     "id": "cassette_mrjunk_funkyjunk",
     "name": "Cassette - Funky Junk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Funky Junk"
+    }
   },
   {
     "id": "cassette_mrjunk_junkyardjunkbois",
     "name": "Cassette - In the Junkyard with the Junkbois",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - In the Junkyard with the Junkbois"
+    }
   },
   {
     "id": "cassette_theloners_colours",
     "name": "Cassette - Colours",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Colours"
+    }
   },
   {
     "id": "cassette_theloners_countryroads",
     "name": "Cassette - Country Roads",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Country Roads"
+    }
   },
   {
     "id": "cassette_theloners_fireplacefolk",
     "name": "Cassette - Fireplace Folk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Fireplace Folk"
+    }
   },
   {
     "id": "cassette_theloners_forestwalk",
     "name": "Cassette - Forest Walk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Forest Walk"
+    }
   },
   {
     "id": "cassette_theloners_guitardance",
     "name": "Cassette - Guitar Dance",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Guitar Dance"
+    }
   },
   {
     "id": "cassette_theloners_lazysunday",
     "name": "Cassette - Lazy Sunday",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Lazy Sunday"
+    }
   },
   {
     "id": "cassette_theloners_mellowmorning",
     "name": "Cassette - Mellow Morning",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Mellow Morning"
+    }
   },
   {
     "id": "cassette_theloners_oldfriend",
     "name": "Cassette - Old Friend",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Old Friend"
+    }
   },
   {
     "id": "cassette_theloners_springtime",
     "name": "Cassette - Spring Time",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Spring Time"
+    }
   },
   {
     "id": "cassette_theloners_trainstation",
     "name": "Cassette - Train Station",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita cassete - Train Station"
+    }
   },
   {
     "id": "cat_food",
     "name": "Tuna Cat Food",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Atum para gatos"
+    }
   },
   {
     "id": "cat_treat",
     "name": "Cat Treat",
-    "stack_max": 10
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "Petisco para gatos"
+    }
   },
   {
     "id": "caviar_black",
-    "name": "item.name.caviar_black",
-    "stack_max": 1
+    "name": "Black Caviar",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caviar preto"
+    }
   },
   {
     "id": "champagne_soviet",
-    "name": "item.name.champagne_soviet",
-    "stack_max": 1
+    "name": "Soviet Champagne",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Champanhe soviético"
+    }
   },
   {
     "id": "cheese",
     "name": "Cheese",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Queijo"
+    }
   },
   {
     "id": "cheese_rotten",
     "name": "Rotten Cheese",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Queijo mofado"
+    }
   },
   {
     "id": "chervonets_gold",
-    "name": "item.name.chervonets_gold",
-    "stack_max": 1
+    "name": "Gold Chervonets",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chervonets de ouro"
+    }
   },
   {
     "id": "chips",
     "name": "Chips",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Batatinhas"
+    }
   },
   {
     "id": "cigar_havana",
-    "name": "item.name.cigar_box_havana",
-    "stack_max": 1
+    "name": "Box of Havana Cigars",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de charutos havana"
+    }
   },
   {
     "id": "cigarette_case_silver",
-    "name": "item.name.cigarette_case_silver",
-    "stack_max": 1
+    "name": "Silver Cigarette Case",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cigarreira prateada"
+    }
   },
   {
     "id": "coffee",
     "name": "Coffee",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Café"
+    }
   },
   {
     "id": "coffee_beans_tin",
-    "name": "item.name.coffee_beans_tin",
-    "stack_max": 1
+    "name": "Tin of Coffee Beans",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Lata de café em grãos"
+    }
   },
   {
     "id": "coke",
     "name": "Generic cola",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Refrigerante de cola genérico"
+    }
   },
   {
     "id": "container_anti_bleed_gel",
     "name": "Container - Anti Bleed Gel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Gel coagulante"
+    }
   },
   {
     "id": "container_bandage",
     "name": "Container - Bandages",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Ataduras"
+    }
   },
   {
     "id": "container_bandage_military",
     "name": "Container - Military Bandages",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Ataduras militares"
+    }
   },
   {
     "id": "container_bandage_sterilizzata",
-    "name": "Container - Sterilised Bandages",
-    "stack_max": 1
+    "name": "Container - Sterilized Bandages",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Ataduras esterilizadas"
+    }
   },
   {
     "id": "container_med_wound_1",
     "name": "Container - First Aid Medikits",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Kits médicos emergenciais"
+    }
   },
   {
     "id": "container_medikit_1",
     "name": "Container - Improvised Medikits",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Kits médicos improvisados"
+    }
   },
   {
     "id": "container_medikit_2",
     "name": "Container - Standard Medikits",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Kits médicos padrão"
+    }
   },
   {
     "id": "container_medikit_3",
     "name": "Container - Modern Medikits",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Kits médicos avançados"
+    }
   },
   {
     "id": "container_medikit_long",
     "name": "Container - Medikits T-000",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Kits médicos T-000"
+    }
   },
   {
     "id": "container_nail",
     "name": "Container - Nails",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Pregos"
+    }
   },
   {
     "id": "container_pills_anti_rad",
     "name": "Container - Anti-rad Pills",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Pílulas antirradiação"
+    }
   },
   {
     "id": "container_scrap_ammo",
     "name": "Container - Scrap Ammo",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Munição reciclada"
+    }
   },
   {
     "id": "container_scrap_armor",
     "name": "Container - Scrap Armor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Armadura reciclada"
+    }
   },
   {
     "id": "container_scrap_food",
     "name": "Container - Scrap Food",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Comida reciclada"
+    }
   },
   {
     "id": "container_scrap_material",
     "name": "Container - Scrap Material",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Material reciclado"
+    }
   },
   {
     "id": "container_scrap_med",
     "name": "Container - Scrap Meds",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Medicamento reciclado"
+    }
   },
   {
     "id": "container_scrap_weapon",
     "name": "Container - Scrap Weapon",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Arma reciclada"
+    }
   },
   {
     "id": "container_screw_nut",
     "name": "Container - Screw Nuts",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Recipiente - Porcas de parafuso"
+    }
   },
   {
     "id": "copper_wire",
     "name": "Copper wire",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Fio de cobre"
+    },
     "aliases": [
       "fio de cobre",
       "cabo de cobre"
@@ -1894,22 +2911,34 @@
   {
     "id": "cpu",
     "name": "CPU",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "CPU"
+    }
   },
   {
     "id": "crackers",
     "name": "Crackers",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Biscoitos"
+    }
   },
   {
     "id": "crackers_rotten",
     "name": "Crackers",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Biscoitos"
+    }
   },
   {
     "id": "cristallo_blu",
     "name": "Electric crystal",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cristal elétrico"
+    }
   },
   {
     "id": "cristallo_red",
@@ -1919,77 +2948,122 @@
   {
     "id": "cristallo_verde",
     "name": "Chemical crystal",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cristal químico"
+    }
   },
   {
     "id": "cristallo_viola",
     "name": "Violet crystal",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cristal violeta"
+    }
   },
   {
     "id": "crucifix_gold",
     "name": "Golden crucifix",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Crucifixo dourado"
+    }
   },
   {
     "id": "cup_coffee",
     "name": "Cup of coffee",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Xícara de café"
+    }
   },
   {
     "id": "cup_tea",
     "name": "Cup of Tea",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Xícara de chá"
+    }
   },
   {
     "id": "devourer_meat",
     "name": "devourer meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "carne de devorador"
+    }
   },
   {
     "id": "devourer_tooth",
     "name": "Big's tooth",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Dente de Zebu"
+    }
   },
   {
     "id": "document_power_grid",
     "name": "Power Grid documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos da rede elétrica"
+    }
   },
   {
     "id": "document_quest_lab",
     "name": "Lab documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos do laboratório"
+    }
   },
   {
     "id": "documents_a",
     "name": "Class A documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos classe A"
+    }
   },
   {
     "id": "documents_b",
     "name": "Class B documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos classe B"
+    }
   },
   {
     "id": "documents_c",
     "name": "Class C documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos classe C"
+    }
   },
   {
     "id": "documents_d",
     "name": "Class D documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos classe D"
+    }
   },
   {
     "id": "dog_food",
     "name": "Dog Food",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Ração para cães"
+    }
   },
   {
     "id": "drill",
     "name": "Drill",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Broca"
+    },
     "aliases": [
       "broca",
       "furadeira"
@@ -1999,6 +3073,9 @@
     "id": "dumbell",
     "name": "Dumbell",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Halter"
+    },
     "aliases": [
       "halter",
       "halteres"
@@ -2006,18 +3083,27 @@
   },
   {
     "id": "dutch_tape",
-    "name": "duct tape",
-    "stack_max": 1
+    "name": "Duct tape",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "fita vedante"
+    }
   },
   {
     "id": "dvd_drive",
     "name": "DVD drive",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Leitor de DVD"
+    }
   },
   {
     "id": "dvl",
     "name": "EDL",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "EDL"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "bolt_action",
@@ -2030,42 +3116,66 @@
   {
     "id": "egg",
     "name": "Egg",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Ovo"
+    }
   },
   {
     "id": "egg_boiled",
     "name": "Boiled egg",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Ovo cozido"
+    }
   },
   {
     "id": "egg_cooked",
     "name": "Cooked egg",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Ovo frito"
+    }
   },
   {
     "id": "egg_rotten",
     "name": "Rotten Egg",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Ovo podre"
+    }
   },
   {
     "id": "electric_motor",
     "name": "Electric motor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Motor elétrico"
+    }
   },
   {
     "id": "energy_drink",
     "name": "Energy drink",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Energético"
+    }
   },
   {
     "id": "engine_oil",
     "name": "Engine Oil",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Óleo de motor"
+    }
   },
   {
     "id": "famas",
     "name": "Fanaz",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Fanaz"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -2079,6 +3189,9 @@
     "id": "fan",
     "name": "Fan",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Ventoinha"
+    },
     "aliases": [
       "ventoinha",
       "ventilador"
@@ -2087,12 +3200,18 @@
   {
     "id": "flesh_sample",
     "name": "Strange flesh sample",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Amostra de carne estranha"
+    }
   },
   {
     "id": "fn2000",
     "name": "RP 2000",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "RP 2000"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -2108,6 +3227,9 @@
     "id": "fn57",
     "name": "RP 57",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "RP 57"
+    },
     "weapon": {
       "ammo": "ammo_57x28",
       "fire_mode": "semi_automatic",
@@ -2117,22 +3239,34 @@
   {
     "id": "fork",
     "name": "Fork",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Garfo"
+    }
   },
   {
     "id": "fragrance",
     "name": "Fragrance",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Perfume"
+    }
   },
   {
     "id": "fruit_juice",
     "name": "Fruit Juice",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Suco de fruta"
+    }
   },
   {
     "id": "g36",
     "name": "G 76",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "G 76"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -2147,32 +3281,50 @@
   {
     "id": "gameboy",
     "name": "Portable console",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Console portátil"
+    }
   },
   {
     "id": "gamestation",
     "name": "Gamestation",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Estação de jogos"
+    }
   },
   {
     "id": "gas_tank",
     "name": "Propane tank",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Tanque de propano"
+    }
   },
   {
     "id": "generic_chocolate",
     "name": "Generic chocolate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chocolate genérico"
+    }
   },
   {
     "id": "ghoul_tentacles",
-    "name": "ghoul's tentacle",
-    "stack_max": 1
+    "name": "Ghoul's tentacle",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "tentáculo de carniçal"
+    }
   },
   {
     "id": "glock_17_1",
     "name": "Vlok 17",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Vlok 17"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "semi_automatic",
@@ -2182,52 +3334,82 @@
   {
     "id": "gm_counter",
     "name": "gm counter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "contador geiger"
+    }
   },
   {
     "id": "gps_marker",
     "name": "GPS Marker",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Rastreador GPS"
+    }
   },
   {
     "id": "grenade_chemical",
     "name": "Chemical Grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada química"
+    }
   },
   {
     "id": "grenade_christmas",
     "name": "Christmas Grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada de Natal"
+    }
   },
   {
     "id": "grenade_f1",
     "name": "T-1 Grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada T-1"
+    }
   },
   {
     "id": "grenade_flash",
     "name": "Flashbang grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada de atordoamento"
+    }
   },
   {
     "id": "grenade_mine_pmn",
     "name": "PMN land mine",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Mina terrestre PMN"
+    }
   },
   {
     "id": "grenade_rgd5",
     "name": "RDG-5 Grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada RDG-5"
+    }
   },
   {
     "id": "grenade_rgn",
     "name": "SGN Grenade",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Granada SGN"
+    }
   },
   {
     "id": "groza_1",
     "name": "Grusa 1",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Grusa 1"
+    },
     "weapon": {
       "ammo": "ammo_762x39",
       "fire_mode": "automatic",
@@ -2241,6 +3423,9 @@
     "id": "groza_4",
     "name": "Grusa 4",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Grusa 4"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -2253,37 +3438,58 @@
   {
     "id": "gunpowder_blu",
     "name": "Blue gunpowder",
-    "stack_max": 100
+    "stack_max": 100,
+    "names": {
+      "pt_BR": "Pólvora azul"
+    }
   },
   {
     "id": "gunpowder_green",
     "name": "Green gunpowder",
-    "stack_max": 100
+    "stack_max": 100,
+    "names": {
+      "pt_BR": "Pólvora verde"
+    }
   },
   {
     "id": "gunpowder_orange",
     "name": "Orange gunpowder",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pólvora laranja"
+    }
   },
   {
     "id": "gunpowder_red",
     "name": "Red gunpowder",
-    "stack_max": 100
+    "stack_max": 100,
+    "names": {
+      "pt_BR": "Pólvora vermelha"
+    }
   },
   {
     "id": "hair_dryer",
     "name": "Hair dryer",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Secador de cabelo"
+    }
   },
   {
     "id": "hamburger",
     "name": "Hamburger",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Hambúrguer"
+    }
   },
   {
     "id": "hammer",
     "name": "Hammer",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Martelo"
+    },
     "aliases": [
       "martelo"
     ]
@@ -2291,47 +3497,74 @@
   {
     "id": "hard_disk",
     "name": "Hard disk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Disco rígido"
+    }
   },
   {
     "id": "headset_lamp1",
     "name": "Standard headlamp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Farol padrão"
+    }
   },
   {
     "id": "headset_lamp2",
     "name": "All direction headlamp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Farol multidirecional"
+    }
   },
   {
     "id": "headset_nv_1",
     "name": "Night vision goggles 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Óculos de visão noturna 1"
+    }
   },
   {
     "id": "headset_nv_2",
     "name": "Night vision goggles 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Óculos de visão noturna 2"
+    }
   },
   {
     "id": "headset_nv_3",
     "name": "Night vision goggles 3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Óculos de visão noturna 3"
+    }
   },
   {
     "id": "headset_pumpkin",
     "name": "pumpkin headlamp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "farol de abóbora"
+    }
   },
   {
     "id": "hose",
     "name": "Hose",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mangueira"
+    }
   },
   {
     "id": "hunt12",
     "name": "Ohotnik T-12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Ohotnik T-12"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -2343,58 +3576,91 @@
   },
   {
     "id": "icon_silver",
-    "name": "item.name.tea_glass_holder",
-    "stack_max": 1
+    "name": "Silver Tea-Glass Holder",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Porta-copo de chá de prata"
+    }
   },
   {
     "id": "injector1",
     "name": "Bloodsucker Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção sanguessuga"
+    }
   },
   {
     "id": "injector2",
     "name": "Endurance Booster Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção de resistência"
+    }
   },
   {
     "id": "injector3",
     "name": "Body Fortifying Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção de fortificação corporal"
+    }
   },
   {
     "id": "injector4",
     "name": "Burden Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção de fardo"
+    }
   },
   {
     "id": "injector5",
     "name": "Chow-Down Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção de comilança"
+    }
   },
   {
     "id": "injector6",
     "name": "Rad Shield Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção de escudo antirradiação"
+    }
   },
   {
     "id": "injector7",
     "name": "Healing Stimulant Injector",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Injeção estimulante de cura"
+    }
   },
   {
     "id": "injector_vuoto",
     "name": "Syringe",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Seringa"
+    }
   },
   {
     "id": "iodine_pack",
-    "name": "item.name.iodine_pack",
-    "stack_max": 4
+    "name": "Civil Defense Iodine",
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Iodo da defesa civil"
+    }
   },
   {
     "id": "kbp_9a91",
     "name": "9E-91",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "9E-91"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -2406,117 +3672,186 @@
   {
     "id": "key_city_police_station_armory",
     "name": "Zakov's police station armory key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave do arsenal da delegacia de Zakov"
+    }
   },
   {
     "id": "key_gears",
     "name": "Mr Junk's key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave do sr. Tralha"
+    }
   },
   {
     "id": "key_laboratory_doc_room",
     "name": "Laboratory main room key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso da sala principal do laboratório"
+    }
   },
   {
     "id": "key_laboratory_elevator",
     "name": "Laboratory elevator key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso do elevador do laboratório"
+    }
   },
   {
     "id": "key_laboratory_makeshift_camp",
     "name": "Laboratory entrance key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso da entrada do laboratório"
+    }
   },
   {
     "id": "key_laboratory_rovinata",
     "name": "Ruined Laboratory entrance key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso destruído da entrada do laboratório"
+    }
   },
   {
     "id": "key_laboratory_supply_room",
     "name": "Laboratory supply key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso do depósito do laboratório"
+    }
   },
   {
     "id": "key_mall_extract",
     "name": "Key to the extraction point in the mall basement",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave do ponto de extração no subsolo do shopping"
+    }
   },
   {
     "id": "key_mall_guns_store",
     "name": "Key to the gun store in the mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso da loja de armas no shopping"
+    }
   },
   {
     "id": "key_mall_office",
     "name": "Key to the office room in the mall basement",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso do escritório no subsolo do shopping"
+    }
   },
   {
     "id": "key_mall_svaroski",
     "name": "Key to the Svaruski shop in the mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave da loja Svaruski no shopping"
+    }
   },
   {
     "id": "key_mall_tech_store",
     "name": "Key to the Tech store in the mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave da loja de eletrônicos no shopping"
+    }
   },
   {
     "id": "key_mall_turbine",
     "name": "Key to the turbine room in the mall basement",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso da sala de turbinas no subsolo do shopping"
+    }
   },
   {
     "id": "key_oil_blue",
     "name": "Oil factory personnel key card",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso da equipe da refinaria"
+    }
   },
   {
     "id": "key_oil_green",
     "name": "Key to 1st storage room of oil factory",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso do 1º depósito da refinaria"
+    }
   },
   {
     "id": "key_oil_violet",
     "name": "Key to 2nd storage room of oil factory",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cartão de acesso do 2º depósito da refinaria"
+    }
   },
   {
     "id": "key_sewer",
     "name": "Key to a locked door in the sewer",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave de uma porta trancada no esgoto"
+    }
   },
   {
     "id": "key_sewer_passage",
     "name": "Sewer shortcut key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave de atalho do esgoto"
+    }
   },
   {
     "id": "key_stazione_polizia_villaggio",
     "name": "Police station key",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave da delegacia"
+    }
   },
   {
     "id": "knife",
     "name": "Knife",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Faca"
+    }
   },
   {
     "id": "letter_zs2",
     "name": "Researcher's Note",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bilhete do pesquisador"
+    }
   },
   {
     "id": "lighter",
     "name": "Lighter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Isqueiro"
+    }
   },
   {
     "id": "m1a",
     "name": "N1o",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "N1o"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "semi_automatic",
@@ -2530,6 +3865,9 @@
     "id": "m45a1",
     "name": "N45O1",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "N45O1"
+    },
     "weapon": {
       "ammo": "ammo_45",
       "fire_mode": "semi_automatic",
@@ -2540,6 +3878,9 @@
     "id": "m4a1",
     "name": "N4o1",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "N4o1"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -2556,12 +3897,18 @@
   {
     "id": "mail",
     "name": "Secret mail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Correspondência secreta"
+    }
   },
   {
     "id": "makarov",
     "name": "PN Pokarov",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "PN Pokarov"
+    },
     "weapon": {
       "ammo": "ammo_9x18",
       "fire_mode": "semi_automatic",
@@ -2571,77 +3918,122 @@
   {
     "id": "matches",
     "name": "Matches",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Fósforos"
+    }
   },
   {
     "id": "meat_cooked",
     "name": "Cooked meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carne cozida"
+    }
   },
   {
     "id": "meatballs",
     "name": "meatballs",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "almôndegas"
+    }
   },
   {
     "id": "med_wound_1",
     "name": "First aid medikit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit médico emergencial"
+    }
   },
   {
     "id": "med_wound_2",
     "name": "Professional medikit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit médico profissional"
+    }
   },
   {
     "id": "medikit_1",
     "name": "Improvised medikit",
-    "stack_max": 3
+    "stack_max": 3,
+    "names": {
+      "pt_BR": "Kit médico improvisado"
+    }
   },
   {
     "id": "medikit_2",
     "name": "Standard medikit",
-    "stack_max": 2
+    "stack_max": 2,
+    "names": {
+      "pt_BR": "Kit médico padrão"
+    }
   },
   {
     "id": "medikit_3",
     "name": "Modern medikit",
-    "stack_max": 2
+    "stack_max": 2,
+    "names": {
+      "pt_BR": "Kit médico avançado"
+    }
   },
   {
     "id": "medikit_long",
     "name": "Medikit T-000",
-    "stack_max": 3
+    "stack_max": 3,
+    "names": {
+      "pt_BR": "Kit médico T-000"
+    }
   },
   {
     "id": "metal_pipe",
     "name": "Metal pipe",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Cano de metal"
+    }
   },
   {
     "id": "metro",
     "name": "Tape measure",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Fita métrica"
+    }
   },
   {
     "id": "military_circuit",
     "name": "Military circuit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Circuito militar"
+    }
   },
   {
     "id": "milk",
     "name": "Milk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Leite"
+    }
   },
   {
     "id": "milk_rotten",
     "name": "Rotten Milk",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Leite estragado"
+    }
   },
   {
     "id": "mk47",
     "name": "NC 47 CHIMERA",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "NC 47 CHIMERA"
+    },
     "weapon": {
       "ammo": "ammo_762x39",
       "fire_mode": "automatic",
@@ -2657,677 +4049,1082 @@
   {
     "id": "mod_9a91_handguard_rail",
     "name": "9E-91 rail handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão com trilho 9E-91"
+    }
   },
   {
     "id": "mod_9a91_magazine_20",
     "name": "9E-91 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis 9E-91"
+    }
   },
   {
     "id": "mod_aa12_magazine_1",
     "name": "CC12 5 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 5 cartuchos CC12"
+    }
   },
   {
     "id": "mod_aa12_magazine_2",
     "name": "CC12 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 cartuchos CC12"
+    }
   },
   {
     "id": "mod_aa12_magazine_3",
     "name": "CC12 drum magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador em tambor CC12"
+    }
   },
   {
     "id": "mod_adar_handguard_wooden",
     "name": "APAR wooden handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão de madeira APAR"
+    }
   },
   {
     "id": "mod_adar_stock_modern",
     "name": "APAR modern stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha moderna APAR"
+    }
   },
   {
     "id": "mod_adar_stock_wooden",
     "name": "APAR wooden stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha de madeira APAR"
+    }
   },
   {
     "id": "mod_ak101_magazine_standard",
     "name": "EC-101 standard magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador padrão EC-101"
+    }
   },
   {
     "id": "mod_ak101_magazine_tactical",
     "name": "EC-101 tactical magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador tático EC-101"
+    }
   },
   {
     "id": "mod_ak12_stock_standard",
     "name": "EC-12 standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão EC-12"
+    }
   },
   {
     "id": "mod_ak74_barrel_1",
     "name": "EC series short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto série EC"
+    }
   },
   {
     "id": "mod_ak74_barrel_2",
     "name": "EC series long barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano longo série EC"
+    }
   },
   {
     "id": "mod_ak74_grip_2_b",
     "name": "EC Tacto SAVV Pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura Tacto SAVV EC"
+    }
   },
   {
     "id": "mod_ak74_grip_2_y",
     "name": "EC Tacto SAVV Pistol grip desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura Tacto SAVV EC Deserto"
+    }
   },
   {
     "id": "mod_ak74_grip_s_2",
     "name": "EC standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão EC"
+    }
   },
   {
     "id": "mod_ak74_grip_s_3",
     "name": "EC standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_2_b",
     "name": "EC handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_2_y",
     "name": "EC desert handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão deserto EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_3",
     "name": "EC handguard Thukov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC Thukov"
+    }
   },
   {
     "id": "mod_ak74_handguard_aggressor",
     "name": "EC handguard Aggrexxor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC Aggrexxor"
+    }
   },
   {
     "id": "mod_ak74_handguard_hexagon",
     "name": "EC handguard Pentagoon",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC Pentagoon"
+    }
   },
   {
     "id": "mod_ak74_handguard_moe_grey",
     "name": "EC handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_s_1",
     "name": "EC standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_s_2",
     "name": "EC standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_s_3",
     "name": "EC standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão EC"
+    }
   },
   {
     "id": "mod_ak74_handguard_zhukov_desert",
     "name": "EC handguard Thukov Desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC Thukov Deserto"
+    }
   },
   {
     "id": "mod_ak74_magazine_60",
     "name": "EC 60 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 60 projéteis EC"
+    }
   },
   {
     "id": "mod_ak74_magazine_pmag",
     "name": "EC B mag magazine GEN T3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador B mag GEN T3 EC"
+    }
   },
   {
     "id": "mod_ak74_magazine_s_2",
     "name": "EC standard magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador padrão EC"
+    }
   },
   {
     "id": "mod_ak74_magazine_s_3",
     "name": "EC standard magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador padrão EC"
+    }
   },
   {
     "id": "mod_ak74_magazine_y",
     "name": "EC B mag magazine GEN T3 desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador B mag GEN T3 deserto EC"
+    }
   },
   {
     "id": "mod_ak74_sight_1",
     "name": "EC74 iron sight",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira de ferro EC74"
+    }
   },
   {
     "id": "mod_ak74_stock_2",
     "name": "EC stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha EC"
+    }
   },
   {
     "id": "mod_ak74_stock_3",
     "name": "EC stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha EC"
+    }
   },
   {
     "id": "mod_ak74_stock_4",
     "name": "EC stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha EC"
+    }
   },
   {
     "id": "mod_ak74_stock_s_1",
     "name": "EC standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão EC"
+    }
   },
   {
     "id": "mod_ak74_stock_s_2",
     "name": "EC standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão EC"
+    }
   },
   {
     "id": "mod_ak74_stock_s_3",
     "name": "EC standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão EC"
+    }
   },
   {
     "id": "mod_ak74_stock_uas",
     "name": "EC Stock YUAS",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha EC YUAS"
+    }
   },
   {
     "id": "mod_ak74u_handguard_1",
     "name": "EC-74u handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC-74u"
+    }
   },
   {
     "id": "mod_ak74u_handguard_2",
     "name": "EC-74u handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão EC-74u"
+    }
   },
   {
     "id": "mod_ak_wooden_grip",
     "name": "EC wooden foregrip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura frontal de madeira EC"
+    }
   },
   {
     "id": "mod_ak_wooden_grip_rail",
     "name": "EC wooden foregrip with rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura frontal de madeira com trilho EC"
+    }
   },
   {
     "id": "mod_aps_stock",
     "name": "ETS stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha ETS"
+    }
   },
   {
     "id": "mod_ar15_barrel_1",
     "name": "N4o1 short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto N4o1"
+    }
   },
   {
     "id": "mod_ar15_barrel_2",
     "name": "N4o1 long barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano longo N4o1"
+    }
   },
   {
     "id": "mod_ar15_brake_1",
     "name": "TR-15 muzzle brake",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca TR-15"
+    }
   },
   {
     "id": "mod_ar15_grip_1",
     "name": "N4o1 standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão N4o1"
+    }
   },
   {
     "id": "mod_ar15_grip_2",
     "name": "TR-15 desert pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura Deserto TR-15"
+    }
   },
   {
     "id": "mod_ar15_grip_3",
     "name": "TR-15 pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola TR-15"
+    }
   },
   {
     "id": "mod_ar15_grip_ergo_tan",
     "name": "TR-15 ergo pistol grip desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola ergo. TR-15 deserto"
+    }
   },
   {
     "id": "mod_ar15_grip_green",
     "name": "TR-15 green pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura verde TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_1",
     "name": "N4o1 standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão N4o1"
+    }
   },
   {
     "id": "mod_ar15_handguard_2",
     "name": "TR-15 LYUA-C Handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão LYUA-C TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_3",
     "name": "TR-15 desert handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão Deserto TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_4",
     "name": "TR-15 Handguard Lone Moon",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão Lua Solitária TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_black",
     "name": "TR-15 black handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão preto TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_green",
     "name": "TR-15 green handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão verde TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_kac",
     "name": "TR-15 Handguard CAK XRU",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão CAK XRU TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_mlok",
     "name": "TR-15 Handguard Macpul N-LOK",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão Macpul N-LOK TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_qd_rail",
     "name": "TR-15 Handguard KV-rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão KV com trilho TR-15"
+    }
   },
   {
     "id": "mod_ar15_handguard_smr",
     "name": "TR-15 Handguard TNR mt16",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão TNR mt16 TR-15"
+    }
   },
   {
     "id": "mod_ar15_iron_sight",
     "name": "TR-15 iron sight",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira de ferro TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_30",
     "name": "TR-15 standard magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador padrão TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_30_2",
     "name": "TR-15 B mag magazine GEN T3 desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador B mag GEN T3 deserto TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_40_tan",
     "name": "TR-15 B mag 40 round magazine desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 40 projéteis TR-15 deserto"
+    }
   },
   {
     "id": "mod_ar15_magazine_60",
     "name": "TR-15 extended magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador estendido TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_cell",
     "name": "TR-15 windowed 45-round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 45 projéteis com janela TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_pmag",
     "name": "TR-15 B mag magazine GEN T3",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador B mag GEN T3 TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_pmag_green",
     "name": "TR-15 B mag magazine GEN T3 Green",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador B mag GEN T3 Verde TR-15"
+    }
   },
   {
     "id": "mod_ar15_magazine_smoke",
     "name": "TR-15 smoked magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador com fumaça TR-15"
+    }
   },
   {
     "id": "mod_ar15_silencer_1",
-    "name": "Suppressor 5.56x45 CAK CBSS",
-    "stack_max": 1
+    "name": "Suppressor 5.56x45mm CAK CBSS",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 5,56x45mm CAK CBSS"
+    }
   },
   {
     "id": "mod_ar15_silencer_2",
-    "name": "Suppressor 5.56x45 CAK CBSS desert",
-    "stack_max": 1
+    "name": "Suppressor 5.56x45mm CAK CBSS desert",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 5,56x45mm CAK CBSS desert"
+    }
   },
   {
     "id": "mod_ar15_silencer_3",
     "name": "Suppressor 5.56x45 SafeFire heavy",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 5.56x45 SafeFire pesado"
+    }
   },
   {
     "id": "mod_ar15_stock_1",
     "name": "N4o1 standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão N4o1"
+    }
   },
   {
     "id": "mod_ar15_stock_2",
     "name": "TR-15 stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_3",
     "name": "TR-15 stock KTR desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha KTR Deserto TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_ctr_black",
     "name": "TR-15 stock KTR black",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha KTR preta TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_green",
     "name": "TR-15 stock KTR Green",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha KTR Verde TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_prs",
     "name": "TR-15 stock Macpul PSR",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha Macpul PSR TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_tactical_desert",
     "name": "TR-15 tactical stock desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha tática Deserto TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_tactical_grey",
-    "name": "TR-15 tactical stock grey",
-    "stack_max": 1
+    "name": "TR-15 tactical stock gray",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha tática cinza TR-15"
+    }
   },
   {
     "id": "mod_ar15_stock_wm",
     "name": "TR-15 WM stock War Machine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha Máquina Bélica TR-15 WM"
+    }
   },
   {
     "id": "mod_ash12_brake_standard",
     "name": "Sha-12 standard brake",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio padrão Sha-12"
+    }
   },
   {
     "id": "mod_ash12_magazine_10",
     "name": "Sha-12 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis Sha-12"
+    }
   },
   {
     "id": "mod_ash12_magazine_20",
     "name": "Sha-12 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis Sha-12"
+    }
   },
   {
     "id": "mod_ash12_sight",
     "name": "Sha-12 standard sight",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira padrão Sha-12"
+    }
   },
   {
     "id": "mod_ash12_silencer_1",
     "name": "Sha-12 short suppressor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor curto Sha-12"
+    }
   },
   {
     "id": "mod_ash12_silencer_2",
     "name": "Sha-12 long suppressor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor longo Sha-12"
+    }
   },
   {
     "id": "mod_aug_def_handguard",
     "name": "OUG default handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard padrão OUG"
+    }
   },
   {
     "id": "mod_aug_foregrip",
     "name": "OUG foregrip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura frontal OUG"
+    }
   },
   {
     "id": "mod_aug_handguard",
     "name": "OUG handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard OUG"
+    }
   },
   {
     "id": "mod_aug_magazine_30",
     "name": "OUG 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 30 tiros OUG"
+    }
   },
   {
     "id": "mod_aug_magazine_30_desert",
     "name": "OUG 30 round desert magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mag deserto 30 tiros OUG"
+    }
   },
   {
     "id": "mod_aug_magazine_60",
     "name": "OUG 60 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 60 tiros OUG"
+    }
   },
   {
     "id": "mod_aug_scope",
     "name": "OUG scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira OUG"
+    }
   },
   {
     "id": "mod_aug_stock_black",
     "name": "OUG black stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha preta OUG"
+    }
   },
   {
     "id": "mod_aug_stock_desert",
     "name": "OUG desert stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha deserto OUG"
+    }
   },
   {
     "id": "mod_aug_stock_green",
     "name": "OUG green stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha verde OUG"
+    }
   },
   {
     "id": "mod_brake_12x70_choke",
     "name": "Choke 12x70 Karlson extended",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Choke 12x70 Karlson estendido"
+    }
   },
   {
     "id": "mod_brake_12x70_saiga",
     "name": "Muzzle brake 12x70 Dragoon",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 12x70 Dragoon"
+    }
   },
   {
     "id": "mod_brake_45_comp",
     "name": "Muzzle brake .45 ACP Kompakt",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca .45 ACP Kompakt"
+    }
   },
   {
     "id": "mod_brake_545x39_pws",
     "name": "Muzzle brake 5.45x39 TVS CQB",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5,45x39 TVS CQB"
+    }
   },
   {
     "id": "mod_brake_545x39_rrd",
     "name": "Muzzle brake 5.45x39 PPD-3C",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5,45x39 PPD-3C"
+    }
   },
   {
     "id": "mod_brake_545x39_srvv",
     "name": "Muzzle brake 5.45x39 ZPWW",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5,45x39 ZPWW"
+    }
   },
   {
     "id": "mod_brake_556x45_linear",
     "name": "Linear compensator 5.56x45",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Compensador linear 5.56x45"
+    }
   },
   {
     "id": "mod_brake_556x45_pws",
     "name": "Muzzle brake 5.56x45 TVS CQB",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5,56x45 TVS CQB"
+    }
   },
   {
     "id": "mod_brake_556x45_triport",
     "name": "Muzzle brake 5.56x45 Tri-Vent",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5.56x45 Tri-Vent"
+    }
   },
   {
     "id": "mod_brake_556x45_vendetta",
     "name": "Muzzle brake 5.56x45 revenge",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 5,56x45 Vingança"
+    }
   },
   {
     "id": "mod_brake_762x51_vendetta",
     "name": "Muzzle brake 7.62x51 and 7.62x39 revenge",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 7,62x51 e 7,62x39 Vingança"
+    }
   },
   {
     "id": "mod_brake_762x54r",
     "name": "Muzzle brake 7.62x54R DKT-2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca 7.62x54R DKT-2"
+    }
   },
   {
     "id": "mod_brake_9x19_1",
     "name": "Muzzle brake PPD-3C for 9x18, 9x19",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca PPD-3C para 9x18, 9x19"
+    }
   },
   {
     "id": "mod_brake_9x19_2",
     "name": "Muzzle brake TVS CQB for 9x18, 9x19",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca TVS CQB para 9x18, 9x19"
+    }
   },
   {
     "id": "mod_brake_9x39_fh",
     "name": "Flash hider 9x39 Strizh",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor de clarão 9x39 Strizh"
+    }
   },
   {
     "id": "mod_brake_annihilator",
     "name": "Muzzle brake annikilator for 5.56x45, 7.62x51, 9x19",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Freio de boca para 5,56x45, 7,62x51, 9x19 Annikilator"
+    }
   },
   {
     "id": "mod_dvl_grip",
     "name": "EDL pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola EDL"
+    }
   },
   {
     "id": "mod_dvl_magazine_1",
     "name": "EDL 5 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 5 projéteis EDL"
+    }
   },
   {
     "id": "mod_dvl_magazine_2",
     "name": "EDL 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis EDL"
+    }
   },
   {
     "id": "mod_famas_grip_1",
     "name": "Fanaz standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão Fanaz"
+    }
   },
   {
     "id": "mod_famas_grip_2",
     "name": "Fanaz standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão Fanaz"
+    }
   },
   {
     "id": "mod_famas_handguard_1",
     "name": "Fanaz attachment rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho de acessórios Fanaz"
+    }
   },
   {
     "id": "mod_famas_handguard_2",
     "name": "Fanaz advanced rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho avançado Fanaz"
+    }
   },
   {
     "id": "mod_famas_mag_20",
     "name": "Fanaz 20-round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis Fanaz"
+    }
   },
   {
     "id": "mod_famas_mag_30",
     "name": "Fanaz 30-round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis Fanaz"
+    }
   },
   {
     "id": "mod_famas_mag_60",
     "name": "Fanaz 60-round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 60 projéteis Fanaz"
+    }
   },
   {
     "id": "mod_fn2000_handguard",
     "name": "RP 2000 default handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_handguard_emitter",
     "name": "RP 2000 shroud handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão encoberto RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_handguard_heatsink",
     "name": "RP 2000 heat-sink handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão com dissipador de calor RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_handguard_tactical",
     "name": "RP 2000 quad-rail handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão com trilho quádruplo RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_scope",
     "name": "RP 2000 scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_stock",
     "name": "RP 2000 polymer stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha polimérica RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_stock_exo",
     "name": "RP 2000 exo-shell stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha exocasco RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_stock_skeleton",
     "name": "RP 2000 skeleton stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha vazada RP 2000"
+    }
   },
   {
     "id": "mod_fn2000_stock_tan",
     "name": "RP 2000 desert tactical stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha tática RP 2000 deserto"
+    }
   },
   {
     "id": "mod_foregrip_1",
@@ -3336,13 +5133,19 @@
   },
   {
     "id": "mod_foregrip_1_desert",
-    "name": "foregrip desert",
-    "stack_max": 1
+    "name": "Foregrip desert",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "empunhadura frontal desert"
+    }
   },
   {
     "id": "mod_foregrip_1_green",
-    "name": "foregrip green",
-    "stack_max": 1
+    "name": "Foregrip green",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "empunhadura frontal verde"
+    }
   },
   {
     "id": "mod_foregrip_2",
@@ -3376,743 +5179,1187 @@
   },
   {
     "id": "mod_foregrip_7_desert",
-    "name": "foregrip desert",
-    "stack_max": 1
+    "name": "Foregrip desert",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "empunhadura frontal desert"
+    }
   },
   {
     "id": "mod_foregrip_7_green",
-    "name": "foregrip green",
-    "stack_max": 1
+    "name": "Foregrip green",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "empunhadura frontal verde"
+    }
   },
   {
     "id": "mod_foregrip_vertical_tan",
     "name": "vertical foregrip desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura frontal deserto"
+    }
   },
   {
     "id": "mod_g36_barrel_1",
     "name": "G76 short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto G76"
+    }
   },
   {
     "id": "mod_g36_barrel_2",
     "name": "G76 long barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano longo G76"
+    }
   },
   {
     "id": "mod_g36_handguard_1",
     "name": "G76 short handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão curto G76"
+    }
   },
   {
     "id": "mod_g36_handguard_1_desert",
     "name": "G76 short handguard (desert)",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão curto G76 (Deserto)"
+    }
   },
   {
     "id": "mod_g36_handguard_2",
     "name": "G76 long handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão longo G76"
+    }
   },
   {
     "id": "mod_g36_handguard_2_desert",
     "name": "G76 long handguard (desert)",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão longo G76 (Deserto)"
+    }
   },
   {
     "id": "mod_g36_stock_1",
     "name": "G76 standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão G76"
+    }
   },
   {
     "id": "mod_g36_stock_2",
     "name": "G76 advanced stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha avançada G76"
+    }
   },
   {
     "id": "mod_g36_stock_2_desert",
     "name": "G76 advanced stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha avançada G76"
+    }
   },
   {
     "id": "mod_groza_barrel_1",
     "name": "Grusa short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto Grusa"
+    }
   },
   {
     "id": "mod_groza_barrel_2",
     "name": "Grusa tactical barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano tático Grusa"
+    }
   },
   {
     "id": "mod_groza_barrel_3",
     "name": "Grusa tactical suppressor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor tático Grusa"
+    }
   },
   {
     "id": "mod_groza_handguard_1",
     "name": "Grusa single rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho simples Grusa"
+    }
   },
   {
     "id": "mod_groza_handguard_2",
     "name": "Grusa double rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho duplo Grusa"
+    }
   },
   {
     "id": "mod_groza_magazine_20",
     "name": "Grusa 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis Grusa"
+    }
   },
   {
     "id": "mod_groza_magazine_30",
     "name": "Grusa 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis Grusa"
+    }
   },
   {
     "id": "mod_groza_magazine_50",
     "name": "Grusa 50 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 50 projéteis Grusa"
+    }
   },
   {
     "id": "mod_hunt12_handguard_rail",
     "name": "Ohotnik T-12 M-LOK forend",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão M-LOK Ohotnik T-12"
+    }
   },
   {
     "id": "mod_hunt12_stock",
     "name": "Ohotnik T-12 collapsible stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha retrátil Ohotnik T-12"
+    }
   },
   {
     "id": "mod_laser_box_tan",
     "name": "tactical BEQ laser desert",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Laser tático BEQ deserto"
+    }
   },
   {
     "id": "mod_laser_rosso",
-    "name": "tactical red laser",
-    "stack_max": 1
+    "name": "Tactical red laser",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "laser tático vermelho"
+    }
   },
   {
     "id": "mod_laser_verde",
-    "name": "tactical green laser",
-    "stack_max": 1
+    "name": "Tactical green laser",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "laser tático verde"
+    }
   },
   {
     "id": "mod_m1a_handguard_1",
     "name": "N1o standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão N1o"
+    }
   },
   {
     "id": "mod_m1a_handguard_2",
     "name": "N1o archangel stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha arcanjo N1o"
+    }
   },
   {
     "id": "mod_m1a_handguard_3",
     "name": "N1o modern stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha moderna N1o"
+    }
   },
   {
     "id": "mod_m1a_handguard_ghillie",
     "name": "N1o ghillie stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha ghillie N1o"
+    }
   },
   {
     "id": "mod_m1a_magazine_1",
     "name": "N1o/skop magazine 20 round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis N1o/skop"
+    }
   },
   {
     "id": "mod_m1a_magazine_30",
     "name": "N1o/skop magazine 30 round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis N1o/skop"
+    }
   },
   {
     "id": "mod_m1a_magazine_50",
     "name": "N1o/skop magazine 50 round",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 50 projéteis N1o/skop"
+    }
   },
   {
     "id": "mod_m82_magazine_10",
     "name": "Carret N82 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis Carret N82"
+    }
   },
   {
     "id": "mod_m82_magazine_5",
     "name": "Carret N82 5 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 5 projéteis Carret N82"
+    }
   },
   {
     "id": "mod_mk47_barrel_1",
     "name": "NC 47 short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto NC 47"
+    }
   },
   {
     "id": "mod_mk47_barrel_2",
     "name": "NC 47 long barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano longo NC 47"
+    }
   },
   {
     "id": "mod_mosin_stock_1",
     "name": "Nozin wooden stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha de madeira Nozin"
+    }
   },
   {
     "id": "mod_mosin_stock_2",
     "name": "Nozin modern stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha moderna Nozin"
+    }
   },
   {
     "id": "mod_mp153_handguard_1",
     "name": "NB153 handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão NB153"
+    }
   },
   {
     "id": "mod_mp153_stock_1",
     "name": "NB153 stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha NB153"
+    }
   },
   {
     "id": "mod_mp153_stock_2",
     "name": "NB153 stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha NB153"
+    }
   },
   {
     "id": "mod_mp5_grip",
     "name": "NB5 pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola NB5"
+    }
   },
   {
     "id": "mod_mp5_handguard_1",
     "name": "NB5 standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão NB5"
+    }
   },
   {
     "id": "mod_mp5_handguard_2",
     "name": "NB5 handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão NB5"
+    }
   },
   {
     "id": "mod_mp5_magazine_1",
     "name": "NB5 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis NB5"
+    }
   },
   {
     "id": "mod_mp5_magazine_2",
     "name": "NB5 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis NB5"
+    }
   },
   {
     "id": "mod_mp5_stock_1",
     "name": "NB5 stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha NB5"
+    }
   },
   {
     "id": "mod_mp5_stock_2",
     "name": "NB5 stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha NB5"
+    }
   },
   {
     "id": "mod_mp9_magazine_20",
     "name": "NP9 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 20 tiros NP9"
+    }
   },
   {
     "id": "mod_mp9_magazine_30",
     "name": "NP9 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis NP9"
+    }
   },
   {
     "id": "mod_mp9_magazine_40",
     "name": "NP9 40 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 40 tiros NP9"
+    }
   },
   {
     "id": "mod_p90_handguard",
     "name": "F90 attachment rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho de acessórios F90"
+    }
   },
   {
     "id": "mod_pistol_50bmg_handguard",
     "name": "Pistol .50 BMG handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão de pistola .50 BMG"
+    }
   },
   {
     "id": "mod_pp91_handguard",
     "name": "BB 91 handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão BB 91"
+    }
   },
   {
     "id": "mod_pp91_magazine_1",
     "name": "BB 91 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis BB 91"
+    }
   },
   {
     "id": "mod_pp91_magazine_2",
     "name": "BB 91 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis BB 91"
+    }
   },
   {
     "id": "mod_ppsh_magazine_1",
     "name": "BBsH standard magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador padrão BBsH"
+    }
   },
   {
     "id": "mod_ppsh_magazine_2",
     "name": "BBsH drum magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de tambor BBsH"
+    }
   },
   {
     "id": "mod_protecta_grip",
     "name": "Boulder standard grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura padrão Boulder"
+    }
   },
   {
     "id": "mod_protecta_handguard",
     "name": "Boulder attachment rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho de acessórios Boulder"
+    }
   },
   {
     "id": "mod_protecta_magazine12",
     "name": "Boulder 12 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 12 projéteis Boulder"
+    }
   },
   {
     "id": "mod_protecta_magazine6",
     "name": "Boulder 6 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 6 projéteis Boulder"
+    }
   },
   {
     "id": "mod_r700_magazine_1",
     "name": "Renindon 700 clip magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador destacável Renindon 700"
+    }
   },
   {
     "id": "mod_r700_magazine_2",
     "name": "Renindon 700 extended magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador estendido Renindon 700"
+    }
   },
   {
     "id": "mod_rpk_grip",
     "name": "PRK standard grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura padrão PRK"
+    }
   },
   {
     "id": "mod_rpk_handguard_1",
     "name": "PRK standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão PRK"
+    }
   },
   {
     "id": "mod_rpk_magazine",
     "name": "PRK Drum magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador tambor PRK"
+    }
   },
   {
     "id": "mod_rpk_stock",
     "name": "PRK Standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão PRK"
+    }
   },
   {
     "id": "mod_saiga_12_handguard_1",
     "name": "Paiga-12 polymer handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard polímero Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_handguard_2",
     "name": "Paiga-12 short handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard curto Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_handguard_3",
     "name": "Paiga-12 tactical handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard tático Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_handguard_4",
     "name": "Paiga-12 long handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Handguard longo Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_magazine10",
     "name": "Paiga-12 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 10 tiros Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_magazine20",
     "name": "Paiga-12 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 20 tiros Paiga-12"
+    }
   },
   {
     "id": "mod_saiga_12_magazine5",
     "name": "Paiga-12 5 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador 5 tiros Paiga-12"
+    }
   },
   {
     "id": "mod_scar_barrel_1",
     "name": "Skop short barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano curto Skop"
+    }
   },
   {
     "id": "mod_scar_barrel_2",
     "name": "Skop long barrel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Cano longo Skop"
+    }
   },
   {
     "id": "mod_scar_grip_1",
     "name": "Skop standard pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola padrão Skop"
+    }
   },
   {
     "id": "mod_scar_handguard_1",
     "name": "Skop standard handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão padrão Skop"
+    }
   },
   {
     "id": "mod_scar_handguard_2",
     "name": "Skop long handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão longo Skop"
+    }
   },
   {
     "id": "mod_scar_stock_1",
     "name": "Skop standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão Skop"
+    }
   },
   {
     "id": "mod_scar_stock_2",
     "name": "Skop stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha Skop"
+    }
   },
   {
     "id": "mod_scope_bravo",
     "name": "Break scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica Break"
+    }
   },
   {
     "id": "mod_scope_elcan",
     "name": "Alton scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica Alton"
+    }
   },
   {
     "id": "mod_scope_eotech_1",
     "name": "Edatech dot",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira Edatech"
+    }
   },
   {
     "id": "mod_scope_holosun",
     "name": "Milosun red dot",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira holográfica Milosun"
+    }
   },
   {
     "id": "mod_scope_kobra",
     "name": "Snake sight",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira Cobra"
+    }
   },
   {
     "id": "mod_scope_leupold",
     "name": "Lion scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica Lion"
+    }
   },
   {
     "id": "mod_scope_lpvo",
     "name": "Vortecs 1-6 scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica 1-6 Vortecs"
+    }
   },
   {
     "id": "mod_scope_microdot",
     "name": "Trijacon micro dot",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira micro Trijacon"
+    }
   },
   {
     "id": "mod_scope_mrs",
     "name": "NTS red dot",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira holográfica NTS"
+    }
   },
   {
     "id": "mod_scope_pso",
     "name": "TSU scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica TSU"
+    }
   },
   {
     "id": "mod_scope_pu",
     "name": "CU scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica CO"
+    }
   },
   {
     "id": "mod_scope_spec",
     "name": "Spec scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica Spec"
+    }
   },
   {
     "id": "mod_scope_vuduu",
     "name": "Vadoo scope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mira telescópica Vadoo"
+    }
   },
   {
     "id": "mod_silencer_12x70_1",
-    "name": "suppressor 12x70",
-    "stack_max": 1
+    "name": "Suppressor 12x70mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 12x70mm"
+    }
   },
   {
     "id": "mod_silencer_45",
-    "name": "suppressor 45",
-    "stack_max": 1
+    "name": "Suppressor .45",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor .45"
+    }
   },
   {
     "id": "mod_silencer_45_2",
     "name": "Suppressor .45 ACP Ospray",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor .45 ACP Ospray"
+    }
   },
   {
     "id": "mod_silencer_545x39",
-    "name": "suppressor 5.45x39 Hexaboom",
-    "stack_max": 1
+    "name": "Suppressor 5.45x39mm Hexaboom",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 5,45x39mm Hexaboom"
+    }
   },
   {
     "id": "mod_silencer_545x39_pbs",
-    "name": "suppressor 5.45x39 TBS",
-    "stack_max": 1
+    "name": "Suppressor 5.45x39mm TBS",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 5,45x39mm TBS"
+    }
   },
   {
     "id": "mod_silencer_556x45_coil",
     "name": "Suppressor 5.56x45 Coil",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 5.56x45 Coil"
+    }
   },
   {
     "id": "mod_silencer_57x28",
-    "name": "suppressor 5.7x28",
-    "stack_max": 1
+    "name": "Suppressor 5.7x28mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 5,7x28mm"
+    }
   },
   {
     "id": "mod_silencer_762x25",
-    "name": "suppressor 762x25",
-    "stack_max": 1
+    "name": "Suppressor 7.62x25mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 7,62x25mm"
+    }
   },
   {
     "id": "mod_silencer_762x39",
-    "name": "suppressor 762x39",
-    "stack_max": 1
+    "name": "Suppressor 7.62x39mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 7,62x39mm"
+    }
   },
   {
     "id": "mod_silencer_762x51",
-    "name": "suppressor 7.62x51 PTS/UDK",
-    "stack_max": 1
+    "name": "Suppressor 7.62x51mm PTS/UDK",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 7,62x51mm PTS/UDK"
+    }
   },
   {
     "id": "mod_silencer_762x51_ghillie",
     "name": "suppressor 7.62x51 PTS/UDK Ghillie",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 7,62x51mm PTS/UDK ghillie"
+    }
   },
   {
     "id": "mod_silencer_762x54",
-    "name": "suppressor 762x54",
-    "stack_max": 1
+    "name": "Suppressor 7.62x54mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 7,62x54mm"
+    }
   },
   {
     "id": "mod_silencer_762x54r_2",
     "name": "Suppressor 7.62x54R Hybris 46",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 7.62x54R Hybris 46"
+    }
   },
   {
     "id": "mod_silencer_9x18",
-    "name": "suppressor 9x18",
-    "stack_max": 1
+    "name": "Suppressor 9x18mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 9x18mm"
+    }
   },
   {
     "id": "mod_silencer_9x19",
-    "name": "suppressor 9x19",
-    "stack_max": 1
+    "name": "Suppressor 9x19mm",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "supressor 9x19mm"
+    }
   },
   {
     "id": "mod_silencer_9x19_2",
     "name": "Suppressor 9x19 Obsidiun 9",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 9x19 Obsidiun 9"
+    }
   },
   {
     "id": "mod_silencer_9x39",
     "name": "suppressor 9x39 Hush",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 9x39 Hush"
+    }
   },
   {
     "id": "mod_silencer_9x39_long",
     "name": "Suppressor 9x39 Tishina",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Supressor 9x39 Tishina"
+    }
   },
   {
     "id": "mod_sks_handguard_1",
     "name": "MKM handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão MKM"
+    }
   },
   {
     "id": "mod_sks_magazine_10",
     "name": "MKM 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis MKM"
+    }
   },
   {
     "id": "mod_sks_magazine_20",
     "name": "MKM 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis MKM"
+    }
   },
   {
     "id": "mod_sks_magazine_35",
     "name": "MKM 35 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 35 projéteis MKM"
+    }
   },
   {
     "id": "mod_spas_handguard",
     "name": "Stas 12 attachment rail",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Trilho de acessórios Stas 12"
+    }
   },
   {
     "id": "mod_spas_stock",
     "name": "Stas 12 standard stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha padrão Stas 12"
+    }
   },
   {
     "id": "mod_sv98_magazine10",
     "name": "VS-98 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis VS-98"
+    }
   },
   {
     "id": "mod_sv98_magazine5",
     "name": "VS-98 5 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 5 projéteis VS-98"
+    }
   },
   {
     "id": "mod_svd_handguard_1",
     "name": "FRD wooden handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão de madeira FRD"
+    }
   },
   {
     "id": "mod_svd_handguard_2",
     "name": "FRD polymer handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão polimérico FRD"
+    }
   },
   {
     "id": "mod_svd_handguard_3",
     "name": "FRD advanced handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão avançado FRD"
+    }
   },
   {
     "id": "mod_svd_magazine_1",
     "name": "FRD 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis FRD"
+    }
   },
   {
     "id": "mod_svd_magazine_2",
     "name": "FRD 20 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 20 projéteis FRD"
+    }
   },
   {
     "id": "mod_svd_stock_1",
     "name": "FRD wooden stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha de madeira FRD"
+    }
   },
   {
     "id": "mod_svd_stock_2",
     "name": "FRD polymer stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha polimérica FRD"
+    }
   },
   {
     "id": "mod_svd_stock_3",
     "name": "FRD modern stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha moderna FRD"
+    }
   },
   {
     "id": "mod_svd_stock_4",
     "name": "FRD grip stock",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coronha com empunhadura FRD"
+    }
   },
   {
     "id": "mod_svt_handguard",
     "name": "STV-40 handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão STV-40"
+    }
   },
   {
     "id": "mod_svt_magazine_10",
     "name": "STV-40 10 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 10 projéteis STV-40"
+    }
   },
   {
     "id": "mod_svt_magazine_15",
     "name": "STV-40 15 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 15 projéteis STV-40"
+    }
   },
   {
     "id": "mod_tapco_handguard_1",
     "name": "Batko MKM handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão Batko MKM"
+    }
   },
   {
     "id": "mod_tapco_handguard_2",
     "name": "Batko MKM handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão Batko MKM"
+    }
   },
   {
     "id": "mod_torch_1",
-    "name": "standard tactical torch",
-    "stack_max": 1
+    "name": "Standard tactical torch",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "lanterna tática padrão"
+    }
   },
   {
     "id": "mod_torch_2",
-    "name": "modern tactical torch",
-    "stack_max": 1
+    "name": "Modern tactical torch",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "lanterna tática moderna"
+    }
   },
   {
     "id": "mod_val_grip_1",
     "name": "ZZ VEL pistol grip",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Empunhadura de pistola ZZ VEL"
+    }
   },
   {
     "id": "mod_val_handguard_1",
     "name": "ZZ VEL handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão ZZ VEL"
+    }
   },
   {
     "id": "mod_val_heavy_handguard_rail",
     "name": "ZZ VEL Heavy rail handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão com trilho ZZ VEL Heavy"
+    }
   },
   {
     "id": "mod_val_heavy_handguard_tactical",
     "name": "ZZ VEL Heavy tactical handguard",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Guarda-mão tático ZZ VEL Heavy"
+    }
   },
   {
     "id": "mod_val_magazine_1",
     "name": "ZZ VEL magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador ZZ VEL"
+    }
   },
   {
     "id": "mod_val_magazine_2",
     "name": "ZZ VEL 30 round magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 30 projéteis ZZ VEL"
+    }
   },
   {
     "id": "mod_val_magazine_3",
     "name": "ZZ VEL magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador ZZ VEL"
+    }
   },
   {
     "id": "mod_val_magazine_30_poly",
     "name": "ZZ VEL 30 round polymer magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador polimérico de 30 projéteis ZZ VEL"
+    }
   },
   {
     "id": "mod_vector_magazine_1",
     "name": "Sector 21 rounds magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 21 projéteis Sector"
+    }
   },
   {
     "id": "mod_vector_magazine_2",
     "name": "Sector 50 rounds magazine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador de 50 projéteis Sector"
+    }
   },
   {
     "id": "mosin",
     "name": "Nozin Makant",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Nozin Makant"
+    },
     "weapon": {
       "ammo": "ammo_762x54R",
       "fire_mode": "bolt_action",
@@ -4125,6 +6372,9 @@
     "id": "mp153",
     "name": "NB 153",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "NB 153"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -4137,6 +6387,9 @@
     "id": "mp5",
     "name": "NB5",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "NB5"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "automatic",
@@ -4152,6 +6405,9 @@
     "id": "mp9_45",
     "name": "NP9 .45acp",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "NP9 .45acp"
+    },
     "weapon": {
       "ammo": "ammo_45",
       "fire_mode": "automatic",
@@ -4164,6 +6420,9 @@
     "id": "mp9_9x19",
     "name": "NP9 9x19mm",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "NP9 9x19mm"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "automatic",
@@ -4176,6 +6435,9 @@
     "id": "mp_133",
     "name": "MP 133",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "MP 133"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -4185,102 +6447,162 @@
   {
     "id": "mre",
     "name": "MRE",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Refeição pronta"
+    }
   },
   {
     "id": "multi_plug",
     "name": "Multi-plug",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Adaptador"
+    }
   },
   {
     "id": "nail",
     "name": "Nail",
-    "stack_max": 25
+    "stack_max": 25,
+    "names": {
+      "pt_BR": "Prego"
+    }
   },
   {
     "id": "natale_luci_kit",
     "name": "Lights kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de luzes"
+    }
   },
   {
     "id": "necklace_gold",
     "name": "Golden Necklace",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Colar dourado"
+    }
   },
   {
     "id": "nw_dosimeter_tag",
     "name": "Dosimeter tag",
-    "stack_max": 3
+    "stack_max": 3,
+    "names": {
+      "pt_BR": "Plaqueta de dosímetro"
+    }
   },
   {
     "id": "nw_expedition_manifest",
     "name": "Expedition manifest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Manifesto da expedição"
+    }
   },
   {
     "id": "nw_fisherman_tin",
     "name": "Fisherman's tin",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Lata do pescador"
+    }
   },
   {
     "id": "nw_graphite",
     "name": "Reactor graphite",
-    "stack_max": 10
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "Grafite de reator"
+    }
   },
   {
     "id": "nw_ice_core",
     "name": "Ice core",
-    "stack_max": 2
+    "stack_max": 2,
+    "names": {
+      "pt_BR": "Amostra de gelo"
+    }
   },
   {
     "id": "nw_krampus_bell",
     "name": "Krampus bell",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Sino do Krampus"
+    }
   },
   {
     "id": "nw_krampus_chain",
     "name": "Krampus's iron chain",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Corrente de ferro do Krampus"
+    }
   },
   {
     "id": "nw_krampus_coal",
     "name": "A lump of Krampus's coal",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Um pedaço de carvão do Krampus"
+    }
   },
   {
     "id": "nw_krampus_gift",
     "name": "Krampus's Gift",
-    "stack_max": 3
+    "stack_max": 3,
+    "names": {
+      "pt_BR": "Presente do Krampus"
+    }
   },
   {
     "id": "nw_krampus_hide",
     "name": "Krampus's matted hide",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pele emaranhada do Krampus"
+    }
   },
   {
     "id": "nw_krampus_horn",
     "name": "Krampus's horn",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chifre do Krampus"
+    }
   },
   {
     "id": "nw_relay_board",
     "name": "Relay board",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Placa do repetidor"
+    }
   },
   {
     "id": "nw_sealed_cargo",
     "name": "Sealed cargo case",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de carga lacrada"
+    }
   },
   {
     "id": "order_of_lenin",
-    "name": "item.name.medal_courage",
-    "stack_max": 1
+    "name": "Medal for Courage",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Medalha por Bravura"
+    }
   },
   {
     "id": "p90",
     "name": "F90",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "F90"
+    },
     "weapon": {
       "ammo": "ammo_57x28",
       "fire_mode": "automatic",
@@ -4290,42 +6612,66 @@
   {
     "id": "paint_white",
     "name": "White paint",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Tinta branca"
+    }
   },
   {
     "id": "paper",
-    "name": "papers",
-    "stack_max": 1
+    "name": "Papers",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "papéis"
+    }
   },
   {
     "id": "paper_phantom",
     "name": "Phantom's stash coordinate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Coordenadas do estoque do Fantasma"
+    }
   },
   {
     "id": "pasta",
     "name": "Pasta",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Macarrão"
+    }
   },
   {
     "id": "pasta_cooked",
     "name": "Cooked pasta",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Macarrão cozido"
+    }
   },
   {
     "id": "pepper",
     "name": "Pepper",
-    "stack_max": 10
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "Pimenta"
+    }
   },
   {
     "id": "pet_biscuit",
     "name": "Pet Biscuit",
-    "stack_max": 10
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "Biscoito canino"
+    }
   },
   {
     "id": "pillow",
-    "name": "pillow",
+    "name": "Pillow",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "travesseiro"
+    },
     "aliases": [
       "travesseiro"
     ]
@@ -4333,12 +6679,18 @@
   {
     "id": "pills_anti_rad",
     "name": "Anti-rad pills",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Pílula antirradiação"
+    }
   },
   {
     "id": "pistol_50bmg",
     "name": "Pistol .50 BMG",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Pistola .50 BMG"
+    },
     "weapon": {
       "ammo": "ammo_50bmg_standard",
       "fire_mode": "bolt_action",
@@ -4349,6 +6701,9 @@
     "id": "pkm",
     "name": "PMK",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "PMK"
+    },
     "weapon": {
       "ammo": "ammo_762x54R",
       "fire_mode": "automatic",
@@ -4358,27 +6713,42 @@
   {
     "id": "pliers",
     "name": "Pliers",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Alicate"
+    }
   },
   {
     "id": "pot_cooking",
     "name": "Cooking pot",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Panela"
+    }
   },
   {
     "id": "power_bank",
     "name": "Power bank",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carregador portátil"
+    }
   },
   {
     "id": "power_outlet",
     "name": "Power outlet",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Tomada"
+    }
   },
   {
     "id": "pp19_bizon",
     "name": "BB 19 MOOSE",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "BB 19 MOOSE"
+    },
     "weapon": {
       "ammo": "ammo_9x18",
       "fire_mode": "automatic",
@@ -4392,6 +6762,9 @@
     "id": "pp19_bizon_9x19",
     "name": "BB 19 MOOSE",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "BB 19 MOOSE"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "automatic",
@@ -4405,6 +6778,9 @@
     "id": "pp91",
     "name": "BB 91 KERR",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "BB 91 KERR"
+    },
     "weapon": {
       "ammo": "ammo_9x18",
       "fire_mode": "automatic",
@@ -4417,6 +6793,9 @@
     "id": "ppsh_41_1",
     "name": "BBsH 41",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "BBsH 41"
+    },
     "weapon": {
       "ammo": "ammo_762x25",
       "fire_mode": "automatic",
@@ -4429,6 +6808,9 @@
     "id": "ppsh_41_rot",
     "name": "Rotking BBsH",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Rotking BBsH"
+    },
     "weapon": {
       "ammo": "ammo_762x25",
       "fire_mode": "automatic",
@@ -4438,12 +6820,18 @@
   {
     "id": "prologue_letter",
     "name": "Letter for Barman",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carta para o bartender"
+    }
   },
   {
     "id": "protecta_1",
     "name": "Boulder",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Boulder"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -4456,522 +6844,834 @@
   {
     "id": "psy_helmet",
     "name": "Psy Helmet",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Capacete psíquico"
+    }
   },
   {
     "id": "quest_battery_camera",
     "name": "Camera's battery",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bateria da câmera"
+    }
   },
   {
     "id": "quest_concrete_bag",
     "name": "Concrete box",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de concreto"
+    }
   },
   {
     "id": "quest_crimson_equipment_bag",
     "name": "Briefcase",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta"
+    }
   },
   {
     "id": "quest_dcm_forest_village_1",
     "name": "Rare Vodka",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Vodca rara"
+    }
   },
   {
     "id": "quest_dcm_forest_village_2",
     "name": "Police Briefcase",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta policial"
+    }
   },
   {
     "id": "quest_dcm_ind_1",
     "name": "Concrete Bag - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Saco de cimento - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_ind_2",
     "name": "Rotor - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Rotor - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_ind_3",
     "name": "Special Tool Box 1 - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial 1 - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_ind_4",
     "name": "USB data 1 - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive 1 - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_ind_5",
     "name": "Briefcase - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_ind_6",
     "name": "Electric Motor - Industrial Area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Motor elétrico - Área industrial"
+    }
   },
   {
     "id": "quest_dcm_lab_1",
     "name": "Laboratory Documents 1",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos do laboratório 1"
+    }
   },
   {
     "id": "quest_dcm_lab_2",
     "name": "Laboratory Documents 2",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos do laboratório 2"
+    }
   },
   {
     "id": "quest_dcm_mall_1",
     "name": "USB data 1 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive 1 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_10",
     "name": "Box of Ammo - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de munição - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_11",
     "name": "Sapphire Necklace - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Colar de safira - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_12",
     "name": "Rotor 2 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Rotor 2 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_13",
     "name": "USB data 2 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive 2 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_14",
     "name": "Special Tool Box 2 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial 2 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_15",
     "name": "CCTV Camera 1 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Câmera CCTV 1 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_16",
     "name": "CCTV Camera 2 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Câmera CCTV 2 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_2",
     "name": "Rare Whisky - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Uísque raro - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_3",
     "name": "Shoes - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Sapatos - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_4",
     "name": "Special Tool Box 1 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial 1 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_5",
     "name": "Dumbell - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Halter - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_6",
     "name": "Med Box - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de primeiros socorros - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_7",
     "name": "Rotor 1 - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Rotor 1 - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_8",
     "name": "Toilet Paper - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Papel higiênico - Shopping"
+    }
   },
   {
     "id": "quest_dcm_mall_9",
     "name": "Gamestation - Mall",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Estação de jogos - Shopping"
+    }
   },
   {
     "id": "quest_dcm_motel_1",
     "name": "Good condition car battery",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bateria de carro em boas condições"
+    }
   },
   {
     "id": "quest_dcm_motel_2",
     "name": "Motel briefcase",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta do hotel"
+    }
   },
   {
     "id": "quest_dcm_orel_outpost_1",
     "name": "Special Tool Box - Old Train Station",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial - Antiga estação de trem"
+    }
   },
   {
     "id": "quest_dcm_radio_tower_1",
     "name": "Rare Circuit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Circuito raro"
+    }
   },
   {
     "id": "quest_dcm_sawmill_1",
     "name": "Special Tool Box - Sawmill indoor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial - Interior da serraria"
+    }
   },
   {
     "id": "quest_dcm_sawmill_2",
     "name": "Special Tool Box - Sawmill outdoor",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial - Exterior da serraria"
+    }
   },
   {
     "id": "quest_dcm_sewer_1",
     "name": "Special Tool Box - Sewer",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial - Esgoto"
+    }
   },
   {
     "id": "quest_dcm_sewer_2",
     "name": "Rotor - Sewer",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Rotor - Esgoto"
+    }
   },
   {
     "id": "quest_dcm_sewer_3",
     "name": "Briefcase - Sewer",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta - Esgoto"
+    }
   },
   {
     "id": "quest_dcm_zakov_1",
     "name": "Car Battery - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "bateria de carro - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_10",
     "name": "Briefcase 3 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 3 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_11",
     "name": "Expensive Coffee - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Café caro - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_12",
     "name": "Sapphire Necklace - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Colar de safira - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_13",
     "name": "Carton of Cigarettes - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maço de cigarros - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_14",
     "name": "Dumbell - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Halter - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_15",
     "name": "Shoes 1 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Sapatos 1 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_16",
     "name": "Shoes 2 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Sapatos 2 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_17",
     "name": "Expensive Wine - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Vinho caro - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_18",
     "name": "Book - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Livro - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_19",
     "name": "Pasta - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Macarrão - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_2",
     "name": "Briefcase 1 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 1 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_20",
     "name": "CCTV - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Câmera CCTV - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_21",
     "name": "USB data 2 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive 2 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_22",
     "name": "Briefcase 4 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 4 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_23",
     "name": "Briefcase 5 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 5 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_24",
     "name": "Briefcase 6 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 6 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_3",
     "name": "Briefcase 2 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Maleta 2 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_4",
     "name": "Special Tool Box 1 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa de ferramentas especial 1 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_5",
     "name": "USB data 1 - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive 1 - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_6",
     "name": "Fire Station Documents - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos do quartel de bombeiros - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_7",
     "name": "Police Station Documents - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos da delegacia - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_8",
     "name": "Gas Tank - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Tanque de gasolina - Zakov"
+    }
   },
   {
     "id": "quest_dcm_zakov_9",
     "name": "Med Box - Zakov",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de primeiros socorros - Zakov"
+    }
   },
   {
     "id": "quest_document_2",
     "name": "Secret documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos secretos"
+    }
   },
   {
     "id": "quest_documents_fire_station",
     "name": "Zakov fire station documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos do quartel de bombeiros de Zakov"
+    }
   },
   {
     "id": "quest_documents_police_station",
     "name": "Zakov police station documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos da delegacia de Zakov"
+    }
   },
   {
     "id": "quest_documents_revelations_1",
     "name": "First part of the Crystal documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Primeira parte dos documentos do cristal"
+    }
   },
   {
     "id": "quest_documents_revelations_2",
     "name": "Second part of the Crystal documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Segunda parte dos documentos do cristal"
+    }
   },
   {
     "id": "quest_documents_rotking",
     "name": "Chemical anomaly document",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documento da anomalia química"
+    }
   },
   {
     "id": "quest_documents_school",
     "name": "Documents found in the school",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos encontrados na escola"
+    }
   },
   {
     "id": "quest_dogtag_spy",
     "name": "Vlasov's Dogtag",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Plaqueta de identificação do Vlasov"
+    }
   },
   {
     "id": "quest_dynamite",
     "name": "Dynamite",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Dinamite"
+    }
   },
   {
     "id": "quest_eyes_spy",
     "name": "Vlasov's eyes",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Olhos do Vlasov"
+    }
   },
   {
     "id": "quest_find_usb_sawmill",
     "name": "USB drive found in the sawmill",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive encontrado na serraria"
+    }
   },
   {
     "id": "quest_motel_2_document",
     "name": "Secret documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos secretos"
+    }
   },
   {
     "id": "quest_psy_helmet_circuit",
     "name": "Strange circuit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Circuito estranho"
+    }
   },
   {
     "id": "quest_retrieve_document_village",
     "name": "Secret documents",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documentos secretos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_1",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_2",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_3",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_4",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_5",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_6",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_cc",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrieve_equipment_ga",
     "name": "Equipment chest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Baú de equipamentos"
+    }
   },
   {
     "id": "quest_retrive_analyzer_anomaly_fire_big",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_anomaly_fire_medium",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_anomaly_gas_big",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_anomaly_gas_medium",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_forest",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_industrial_area",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_makeshift_camp",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_mall",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_analyzer_swamp",
-    "name": "scientiest's analyzer",
-    "stack_max": 1
+    "name": "scientist's analyzer",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "analisador do cientista"
+    }
   },
   {
     "id": "quest_retrive_backpack_forest",
     "name": "Lost backpack found in the forest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila perdida encontrada na floresta"
+    }
   },
   {
     "id": "quest_retrive_backpack_industrial_area",
     "name": "Lost backpack found in the industrial area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila perdida encontrada na área industrial"
+    }
   },
   {
     "id": "quest_retrive_backpack_makeshift_camp",
     "name": "Lost backpack found in the makeshift camp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila perdida encontrada no acampamento provisório"
+    }
   },
   {
     "id": "quest_retrive_backpack_swamp",
     "name": "Lost backpack found in the swamp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Mochila perdida encontrada no pântano"
+    }
   },
   {
     "id": "quest_retrive_document_forest",
     "name": "Lost document found in the forest",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documento perdido encontrado na floresta"
+    }
   },
   {
     "id": "quest_retrive_document_industrial_area",
     "name": "Lost document found in the industrial area",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documento perdido encontrado na área industrial"
+    }
   },
   {
     "id": "quest_retrive_document_makeshift_camp",
     "name": "Lost document found in the makeshift camp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documento perdido encontrado no acampamento provisório"
+    }
   },
   {
     "id": "quest_retrive_document_swamp",
     "name": "Lost document found in the swamp",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Documento perdido encontrado no pântano"
+    }
   },
   {
     "id": "quest_transmitter",
     "name": "Transmitter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Transmissor"
+    }
   },
   {
     "id": "r700_1",
     "name": "Marauder 700",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Marauder 700"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "bolt_action",
@@ -4982,6 +7682,9 @@
     "id": "r700_modern",
     "name": "Marauder 700 Modern",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Marauder 700 Modern"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "bolt_action",
@@ -4995,77 +7698,122 @@
   {
     "id": "rabbit_pelt",
     "name": "Rabbit pelt",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "pele de coelho"
+    }
   },
   {
     "id": "rags",
-    "name": "Rags",
-    "stack_max": 10
+    "name": "rags",
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "trapos"
+    }
   },
   {
     "id": "ram",
     "name": "RAM",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Memória RAM"
+    }
   },
   {
     "id": "raw_meat",
     "name": "Raw meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carne crua"
+    }
   },
   {
     "id": "raw_pelt",
     "name": "Pelt",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pele"
+    }
   },
   {
     "id": "red_cigarettes",
     "name": "Molbaro Cigarette",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Cigarro molbaro"
+    }
   },
   {
     "id": "red_wine",
     "name": "Red Wine",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Vinho tinto"
+    }
   },
   {
     "id": "relay",
     "name": "Relay",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Relé"
+    }
   },
   {
     "id": "repair_armor_1_high",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_armor_1_low",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_armor_2_high",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_armor_2_low",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_armor_high",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_armor_low",
     "name": "Armor repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armadura"
+    }
   },
   {
     "id": "repair_power_grid",
     "name": "Repair kit for the power grid",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos para a rede elétrica"
+    }
   },
   {
     "id": "repair_radio_tower",
@@ -5075,47 +7823,74 @@
   {
     "id": "repair_weapon1_high",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "repair_weapon1_low",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "repair_weapon2_high",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "repair_weapon2_low",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "repair_weapon3_high",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "repair_weapon3_low",
     "name": "Weapon repair kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de reparos de armas"
+    }
   },
   {
     "id": "ring_grigory",
     "name": "Grigoriy's ring",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Anel do Grigoriy"
+    }
   },
   {
     "id": "rope",
     "name": "Rope",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Corda"
+    }
   },
   {
     "id": "roubles",
     "name": "Roubles",
     "stack_max": 999,
+    "names": {
+      "pt_BR": "Rublos"
+    },
     "aliases": [
       "rublos",
       "dinheiro"
@@ -5125,6 +7900,9 @@
     "id": "rpk",
     "name": "PRK 16",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "PRK 16"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -5139,12 +7917,18 @@
   {
     "id": "russian_chocolate",
     "name": "Premium chocolate",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chocolate premium"
+    }
   },
   {
     "id": "saiga12",
     "name": "Paiga-12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Paiga-12"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -5159,42 +7943,66 @@
   {
     "id": "salame",
     "name": "Salami",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Salame"
+    }
   },
   {
     "id": "salame_rotten",
     "name": "Rotten Salami",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Salame podre"
+    }
   },
   {
     "id": "salt",
     "name": "Salt",
-    "stack_max": 10
+    "stack_max": 10,
+    "names": {
+      "pt_BR": "Sal"
+    }
   },
   {
     "id": "sandwich_butter",
     "name": "Sandwich with Butter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão com manteiga"
+    }
   },
   {
     "id": "sandwich_meat",
     "name": "Sandwich with meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão com carne"
+    }
   },
   {
     "id": "sandwich_salame",
     "name": "Sandwich with salami",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão com salame"
+    }
   },
   {
     "id": "sandwich_wurstel",
     "name": "Sandwich with wurstel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pão com linguiça"
+    }
   },
   {
     "id": "santa_ak",
     "name": "Santa EC 74",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Santa EC 74"
+    },
     "weapon": {
       "ammo": "ammo_545x39",
       "fire_mode": "automatic",
@@ -5205,6 +8013,9 @@
     "id": "sawed_off_double_shotgun",
     "name": "Sawed off double shotgun",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Espingarda cano duplo serrado"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -5215,6 +8026,9 @@
     "id": "scar_h_1",
     "name": "Skop H",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Skop H"
+    },
     "weapon": {
       "ammo": "ammo_762x51",
       "fire_mode": "automatic",
@@ -5231,6 +8045,9 @@
     "id": "scar_l",
     "name": "Skop L",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Skop L"
+    },
     "weapon": {
       "ammo": "ammo_556x45",
       "fire_mode": "automatic",
@@ -5246,12 +8063,18 @@
   {
     "id": "scatola_nera",
     "name": "Flight recorder",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Caixa-preta"
+    }
   },
   {
     "id": "scientific_analyzer",
     "name": "Scientific analyzer",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Analisador científico"
+    },
     "aliases": [
       "analisador científico"
     ]
@@ -5259,17 +8082,26 @@
   {
     "id": "scissors_surgery",
     "name": "Surgical scissors",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Tesoura cirúrgica"
+    }
   },
   {
     "id": "scrap_ammo",
-    "name": "scrap ammo",
-    "stack_max": 100
+    "name": "Scrap ammo",
+    "stack_max": 100,
+    "names": {
+      "pt_BR": "munição reciclada"
+    }
   },
   {
     "id": "scrap_armor",
-    "name": "scrap armor",
+    "name": "Scrap armor",
     "stack_max": 40,
+    "names": {
+      "pt_BR": "Armadura reciclada"
+    },
     "aliases": [
       "armadura reciclada",
       "armaduras recicladas"
@@ -5277,13 +8109,19 @@
   },
   {
     "id": "scrap_food",
-    "name": "scrap food",
-    "stack_max": 20
+    "name": "Scrap food",
+    "stack_max": 20,
+    "names": {
+      "pt_BR": "comida reciclada"
+    }
   },
   {
     "id": "scrap_material",
-    "name": "scrap material",
+    "name": "Scrap material",
     "stack_max": 50,
+    "names": {
+      "pt_BR": "material reciclado"
+    },
     "aliases": [
       "material reciclado",
       "materiais reciclados"
@@ -5291,18 +8129,27 @@
   },
   {
     "id": "scrap_med",
-    "name": "scrap medicine",
-    "stack_max": 20
+    "name": "Scrap medicine",
+    "stack_max": 20,
+    "names": {
+      "pt_BR": "medicamento reciclado"
+    }
   },
   {
     "id": "scrap_metal",
     "name": "Scrap metal",
-    "stack_max": 50
+    "stack_max": 50,
+    "names": {
+      "pt_BR": "Sucata de metal"
+    }
   },
   {
     "id": "scrap_weapon",
-    "name": "scrap weapon",
+    "name": "Scrap weapon",
     "stack_max": 50,
+    "names": {
+      "pt_BR": "arma reciclada"
+    },
     "aliases": [
       "arma reciclada",
       "armas recicladas"
@@ -5312,6 +8159,9 @@
     "id": "screw_nut",
     "name": "Screw nut",
     "stack_max": 15,
+    "names": {
+      "pt_BR": "Porca de parafuso"
+    },
     "aliases": [
       "parafuso",
       "porca",
@@ -5320,18 +8170,27 @@
   },
   {
     "id": "screwdriver",
-    "name": "screwdriver",
-    "stack_max": 1
+    "name": "Screwdriver",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "chave de fenda"
+    }
   },
   {
     "id": "shampoo",
-    "name": "shampoo",
-    "stack_max": 1
+    "name": "Shampoo",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "xampu"
+    }
   },
   {
     "id": "skorpion",
     "name": "Spyder",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Spyder"
+    },
     "weapon": {
       "ammo": "ammo_9x18",
       "fire_mode": "automatic",
@@ -5342,6 +8201,9 @@
     "id": "sks",
     "name": "MKM",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "MKM"
+    },
     "aliases": [
       "mkm"
     ],
@@ -5356,27 +8218,42 @@
   {
     "id": "smartphone",
     "name": "Smartphone",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Smartphone"
+    }
   },
   {
     "id": "soap",
     "name": "Soap",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Sabão"
+    }
   },
   {
     "id": "spanner_titanium",
-    "name": "item.name.wrench_adjustable",
-    "stack_max": 1
+    "name": "Adjustable Wrench",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave ajustável"
+    }
   },
   {
     "id": "spark_plug",
-    "name": "spark plug",
-    "stack_max": 1
+    "name": "Spark plug",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "vela de ignição"
+    }
   },
   {
     "id": "spas_12_1",
     "name": "Stas 12",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Stas 12"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -5385,28 +8262,43 @@
   },
   {
     "id": "spider_eye",
-    "name": "spider eye",
-    "stack_max": 1
+    "name": "Spider eye",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "olho de aranha"
+    }
   },
   {
     "id": "spider_web",
     "name": "Spider Web",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Teia de aranha"
+    }
   },
   {
     "id": "spoon",
     "name": "Spoon",
-    "stack_max": 5
+    "stack_max": 5,
+    "names": {
+      "pt_BR": "Colher"
+    }
   },
   {
     "id": "spray_bug",
     "name": "Bug spray",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Spray repelente"
+    }
   },
   {
     "id": "sr3mp",
     "name": "SP-3NB",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "SP-3NB"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -5419,6 +8311,9 @@
     "id": "sr_25",
     "name": "RS 25",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "RS 25"
+    },
     "aliases": [
       "rs 25",
       "rs25"
@@ -5438,17 +8333,26 @@
   {
     "id": "ssd",
     "name": "SSD drive",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Leitor de SSD"
+    }
   },
   {
     "id": "stew_meat_beans",
     "name": "Stew with meat and beans",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Ensopado de carne e feijão"
+    }
   },
   {
     "id": "sv98_1",
     "name": "VS-98",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "VS-98"
+    },
     "weapon": {
       "ammo": "ammo_762x54R",
       "fire_mode": "bolt_action",
@@ -5461,6 +8365,9 @@
     "id": "svd",
     "name": "FRD",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "FRD"
+    },
     "aliases": [
       "frd"
     ],
@@ -5478,6 +8385,9 @@
     "id": "svt_40",
     "name": "STV-40",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "STV-40"
+    },
     "weapon": {
       "ammo": "ammo_762x54R",
       "fire_mode": "semi_automatic",
@@ -5490,6 +8400,9 @@
     "id": "tapco",
     "name": "Batko MKM",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Batko MKM"
+    },
     "weapon": {
       "ammo": "ammo_762x39",
       "fire_mode": "semi_automatic",
@@ -5504,32 +8417,50 @@
   {
     "id": "tea_bag",
     "name": "Tea bag",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Saquinho de chá"
+    }
   },
   {
     "id": "tea_elephant",
-    "name": "item.name.tea_elephant",
-    "stack_max": 1
+    "name": "Elephant Tea",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chá do elefante"
+    }
   },
   {
     "id": "tennis_ball",
     "name": "Tennis Ball",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Bola de tênis"
+    }
   },
   {
     "id": "toilet_paper",
     "name": "Toilet paper",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Papel higiênico"
+    }
   },
   {
     "id": "toilet_paper_quest",
     "name": "High quality toilet paper",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Papel higiênico de alta qualidade"
+    }
   },
   {
     "id": "toz34",
     "name": "Tus 34",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Tus 34"
+    },
     "weapon": {
       "ammo": "ammo_12x70",
       "fire_mode": "semi_automatic",
@@ -5540,6 +8471,9 @@
     "id": "tt_tokarev",
     "name": "PP Kokarev",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "PP Kokarev"
+    },
     "weapon": {
       "ammo": "ammo_762x25",
       "fire_mode": "semi_automatic",
@@ -5549,22 +8483,34 @@
   {
     "id": "tushonka_fish",
     "name": "Canned fish",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Peixe enlatado"
+    }
   },
   {
     "id": "tushonka_meat",
     "name": "Tushonka",
-    "stack_max": 4
+    "stack_max": 4,
+    "names": {
+      "pt_BR": "Tushonka"
+    }
   },
   {
     "id": "tushonka_reserve",
-    "name": "item.name.tushonka_reserve",
-    "stack_max": 1
+    "name": "State Reserve Tushonka",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Tushonka da reserva estatal"
+    }
   },
   {
     "id": "ump_1",
     "name": "VNP",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "VNP"
+    },
     "weapon": {
       "ammo": "ammo_45",
       "fire_mode": "automatic",
@@ -5574,12 +8520,18 @@
   {
     "id": "usb",
     "name": "Usb",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pen drive"
+    }
   },
   {
     "id": "val_heavy",
     "name": "ZZ VEL Heavy",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "ZZ VEL Heavy"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -5595,6 +8547,9 @@
     "id": "vector",
     "name": "VRIZZ Sector .45 acp",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "VRIZZ Sector .45 acp"
+    },
     "weapon": {
       "ammo": "ammo_45",
       "fire_mode": "automatic",
@@ -5607,6 +8562,9 @@
     "id": "vector_9x19",
     "name": "VRIZZ Sector 9x19mm",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "VRIZZ Sector 9x19 mm"
+    },
     "weapon": {
       "ammo": "ammo_9x19",
       "fire_mode": "automatic",
@@ -5619,6 +8577,9 @@
     "id": "vintar_bc",
     "name": "Wintar BK",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Wintar BK"
+    },
     "weapon": {
       "ammo": "ammo_9x39",
       "fire_mode": "automatic",
@@ -5631,12 +8592,18 @@
   {
     "id": "vodka",
     "name": "Vodka",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Vodca"
+    }
   },
   {
     "id": "water_bottle",
     "name": "Bottle of water",
     "stack_max": 1,
+    "names": {
+      "pt_BR": "Garrafa de água"
+    },
     "aliases": [
       "garrafa de água",
       "água"
@@ -5645,32 +8612,50 @@
   {
     "id": "water_bottle_rotten",
     "name": "Bottle of rotten water",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Garrafa de água podre"
+    }
   },
   {
     "id": "water_mineral_georgian",
-    "name": "item.name.water_mineral_georgian",
-    "stack_max": 1
+    "name": "Georgian Mineral Water",
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Água mineral georgiana"
+    }
   },
   {
     "id": "weather_kit",
     "name": "Weather station kit",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Kit de estação meteorológica"
+    }
   },
   {
     "id": "wheel",
     "name": "Wheel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Roda"
+    }
   },
   {
     "id": "whisky",
     "name": "whisky",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "uísque"
+    }
   },
   {
     "id": "wires",
     "name": "Wires",
     "stack_max": 2,
+    "names": {
+      "pt_BR": "Cabos"
+    },
     "aliases": [
       "cabo",
       "cabos",
@@ -5681,51 +8666,81 @@
   {
     "id": "wolf_meat",
     "name": "Wolf meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Carne de lobo"
+    }
   },
   {
     "id": "wolf_pelt",
     "name": "Wolf pelt",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Pele de lobo"
+    }
   },
   {
     "id": "wrench",
     "name": "Wrench",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Chave inglesa"
+    }
   },
   {
     "id": "wristwatch",
     "name": "Wristwatch",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Relógio de pulso"
+    }
   },
   {
     "id": "wristwatch_gold",
     "name": "Gold Wristwatch",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Relógio de pulso dourado"
+    }
   },
   {
     "id": "wurstel",
     "name": "Wurstel",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Linguiça"
+    }
   },
   {
     "id": "zippo",
     "name": "Zippo lighter",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Isqueiro zippo"
+    }
   },
   {
     "id": "zippo_gold",
     "name": "Golden zippo",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "Isqueiro dourado"
+    }
   },
   {
     "id": "zombie_meat",
     "name": "zombie meat",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "carne de zumbi"
+    }
   },
   {
     "id": "zombie_skin",
     "name": "zombie skin",
-    "stack_max": 1
+    "stack_max": 1,
+    "names": {
+      "pt_BR": "pele de zumbi"
+    }
   }
 ]

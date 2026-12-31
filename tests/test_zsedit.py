@@ -3,6 +3,8 @@ from __future__ import annotations
 import ast
 import json
 import logging
+import subprocess
+import sys
 import tempfile
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
@@ -50,7 +52,55 @@ class CatalogTests(unittest.TestCase):
         catalog = Catalog.bundled()
         self.assertEqual(catalog.resolve("PARAFUSO").id, "screw_nut")
         self.assertEqual(catalog.resolve("lâmpada").id, "bulb")
+        self.assertEqual(catalog.resolve("XTU-3 Padrão").id, "armor_loner_3")
+        self.assertEqual(catalog.resolve("bulb").display_name("pt_BR"), "Lâmpada")
         self.assertEqual(catalog.resolve("rs 25").weapon["ammo"], "ammo_762x51")
+        self.assertGreaterEqual(
+            sum("pt_BR" in item.names for item in catalog.items.values()), 950
+        )
+
+    def test_catalog_builder_reads_game_translation_files(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            gamedata = root / "gamedata"
+            gamedata.mkdir()
+            (gamedata / "barter.json").write_text(
+                json.dumps(
+                    {
+                        "data": {
+                            "widget": {"basic": {"name": "Thing", "stack_max": 10}},
+                            "special": {
+                                "basic": {"name": "item.name.special", "stack_max": 1}
+                            },
+                        }
+                    }
+                )
+            )
+            (gamedata / "alias_map.csv").write_text("Thing,item.name.thing\n")
+            for language, names in (
+                ("english", ("Thing", "Special Item")),
+                ("pt_br", ("Coisa", "Item especial")),
+            ):
+                folder = root / "languages" / language
+                folder.mkdir(parents=True)
+                (folder / f"{language}.csv").write_text(
+                    "Number,Descriptor,Context,CharLimit,Text\n"
+                    f"1,item.name.thing,Item,64,{names[0]}\n"
+                    f"2,item.name.special,Item,64,{names[1]}\n"
+                )
+            output = root / "items.json"
+            builder = Path(__file__).resolve().parents[1] / "tools/build_catalog.py"
+            subprocess.run(
+                [sys.executable, str(builder), str(gamedata), "--output", str(output)],
+                check=True,
+                capture_output=True,
+            )
+            records = {
+                record["id"]: record for record in json.loads(output.read_text())
+            }
+            self.assertEqual(records["widget"]["names"]["pt_BR"], "Coisa")
+            self.assertEqual(records["special"]["name"], "Special Item")
+            self.assertEqual(records["special"]["names"]["pt_BR"], "Item especial")
 
     def test_catalogues_have_matching_keys(self) -> None:
         root = Path(__file__).resolve().parents[1] / "src/zsedit/locales"
@@ -136,6 +186,7 @@ class LocalisationTests(unittest.TestCase):
                 main(["listar_itens", "lampada", "--language", "pt_BR"]), 0
             )
         self.assertIn("máx=1", stdout.getvalue())
+        self.assertIn("Lâmpada", stdout.getvalue())
 
     def test_item_error_is_localised(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
