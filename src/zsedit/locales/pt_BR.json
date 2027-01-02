@@ -51,6 +51,8 @@
   "errors.unknown_item": "Item desconhecido: {item}. Use listar_itens para procurar.",
   "errors.write_save": "Falha ao salvar {path}: {error}. Backup: {backup}",
   "help.description": "Editor de saves do ZERO Sievert",
+  "help.backup_limit": "backups mantidos por save (padrão: 20; 0 mantém todos)",
+  "warnings.backup_cleanup": "O save foi gravado, mas alguns backups antigos não puderam ser removidos: {error}",
   "help.add_item": "adiciona um ou mais itens",
   "help.amount": "novo valor de dinheiro",
   "help.chest_index": "número da página do baú (padrão: 0)",

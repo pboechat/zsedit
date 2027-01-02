@@ -29,4 +29,6 @@ Refresh the catalogue from an installed game with `python tools/build_catalog.py
 
 To add a language, add its keyed message catalogue under `src/zsedit/locales/` and its command names to `src/zsedit/vocabulary.py`.
 
+Backups rotate automatically, retaining the newest 20 per save by their creation timestamp. Use `--backup-limit 10` to change the limit or `--backup-limit 0` to disable rotation and keep every backup. Options work before or after the action. Cleanup runs only after a successful save write and only removes backups named by zsedit; manually named backups are preserved.
+
 Messages use timestamped logging; severity labels are coloured when output goes to a terminal.

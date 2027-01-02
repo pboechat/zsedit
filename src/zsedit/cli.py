@@ -163,6 +163,13 @@ def build_parser() -> argparse.ArgumentParser:
         default="en_GB",
         help=tr("help.language"),
     )
+    parser.add_argument(
+        "--backup-limit",
+        "--limite-backups",
+        type=_nonnegative_int,
+        default=20,
+        help=tr("help.backup_limit"),
+    )
     actions = parser.add_subparsers(
         dest="action",
         required=True,
@@ -192,6 +199,13 @@ def build_parser() -> argparse.ArgumentParser:
             choices=SUPPORTED_LANGUAGES,
             default=argparse.SUPPRESS,
             help=tr("help.language"),
+        )
+        sub.add_argument(
+            "--backup-limit",
+            "--limite-backups",
+            type=_nonnegative_int,
+            default=argparse.SUPPRESS,
+            help=tr("help.backup_limit"),
         )
         return sub
 
@@ -365,7 +379,9 @@ def main(argv: Sequence[str] | None = None) -> int:
                 raise SaveError(
                     tr("errors.action_not_implemented", action=args.command)
                 )
-            backup = write_save(path, save, expected_original=original)
+            backup = write_save(
+                path, save, expected_original=original, backup_limit=args.backup_limit
+            )
             LOGGER.info(result)
             LOGGER.info(tr("output.save_file", path=path))
             LOGGER.info(tr("output.backup_file", path=backup))

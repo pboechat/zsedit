@@ -29,4 +29,6 @@ Atualize o catálogo de uma instalação do jogo com `python tools/build_catalog
 
 Para adicionar outro idioma, crie o catálogo de mensagens com chaves em `src/zsedit/locales/` e os nomes de comandos em `src/zsedit/vocabulary.py`.
 
+Por padrão, os 20 backups mais recentes de cada save são mantidos pela data de criação. Use `--limite-backups 10` para alterar o limite ou `--limite-backups 0` para desativar a rotação e manter todos. A opção funciona antes ou depois da ação. A limpeza ocorre apenas após uma gravação bem-sucedida e só remove backups com o padrão de nomes do zsedit; backups nomeados manualmente são preservados.
+
 As mensagens usam logging com data e hora; os níveis recebem cor quando a saída vai para um terminal.

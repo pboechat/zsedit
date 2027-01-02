@@ -213,6 +213,52 @@ class LocalisationTests(unittest.TestCase):
 
 
 class SaveTests(unittest.TestCase):
+    def test_backup_rotation_uses_filename_dates_and_preserves_other_files(
+        self,
+    ) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            path.write_text(json.dumps(sample_save()))
+            older = path.with_name(path.name + ".backup-20200101-000000-000000.bak")
+            newer = path.with_name(path.name + ".backup-20210101-000000-000000.bak")
+            manual = path.with_name(path.name + ".before-edit.bak")
+            other = path.with_name(
+                "save_shared_2.dat.backup-20200101-000000-000000.bak"
+            )
+            for file in (newer, manual, other, older):
+                file.write_text("backup")
+            backup = write_save(path, sample_save(), backup_limit=2)
+            self.assertTrue(backup.exists())
+            self.assertTrue(newer.exists())
+            self.assertFalse(older.exists())
+            self.assertTrue(manual.exists())
+            self.assertTrue(other.exists())
+
+    def test_backup_rotation_disabled_and_failed_write_keeps_history(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            path.write_text(json.dumps(sample_save()))
+            old = write_save(path, sample_save(), backup_limit=0)
+            write_save(path, sample_save(), backup_limit=0)
+            self.assertEqual(len(list(path.parent.glob("*.bak"))), 2)
+            with patch("zsedit.saves.os.replace", side_effect=OSError("write failed")):
+                with self.assertRaises(SaveError):
+                    write_save(path, sample_save(), backup_limit=1)
+            self.assertTrue(old.exists())
+            self.assertEqual(len(list(path.parent.glob("*.bak"))), 3)
+
+    def test_backup_limit_option_before_and_after_action(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            path.write_text(json.dumps(sample_save()))
+            with patch("zsedit.cli.running_game", return_value=False):
+                for options in (
+                    ["--backup-limit", "1", "set_money", "50"],
+                    ["set_money", "60", "--limite-backups", "1"],
+                ):
+                    self.assertEqual(main([*options, "--save-file", str(path)]), 0)
+            self.assertEqual(len(list(path.parent.glob("*.bak"))), 1)
+
     def test_repair_all_saves_status_changes_when_gear_is_healthy(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / "save_shared_1.dat"

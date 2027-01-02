@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import json
+import logging
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -109,8 +111,40 @@ def _backup_path(path: Path) -> Path:
     return path.with_name(f"{path.name}.backup-{stamp}.bak")
 
 
-def write_save(path: Path, save: Save, expected_original: bytes | None = None) -> Path:
+def _prune_backups(path: Path, newest: Path, limit: int) -> None:
+    if limit == 0:
+        return
+    pattern = re.compile(re.escape(path.name) + r"\.backup-\d{8}-\d{6}-\d{6}\.bak")
+    try:
+        backups = sorted(
+            (
+                candidate
+                for candidate in path.parent.iterdir()
+                if pattern.fullmatch(candidate.name)
+                and candidate.is_file()
+                and not candidate.is_symlink()
+                and candidate != newest
+            ),
+            key=lambda candidate: candidate.name,
+            reverse=True,
+        )
+        # copy2 preserves the save's mtime; the filename records backup creation time.
+        for candidate in backups[limit - 1 :]:
+            candidate.unlink()
+    except OSError as exc:
+        logging.getLogger("zsedit").warning(tr("warnings.backup_cleanup", error=exc))
+
+
+def write_save(
+    path: Path,
+    save: Save,
+    expected_original: bytes | None = None,
+    *,
+    backup_limit: int = 20,
+) -> Path:
     """Back up the original, then replace it atomically with validated JSON."""
+    if backup_limit < 0:
+        raise SaveError(tr("errors.nonnegative_required"))
     encoded = json.dumps(save, ensure_ascii=False, separators=(",", ":")).encode()
     json.loads(encoded)
     backup = _backup_path(path)
@@ -139,6 +173,7 @@ def write_save(path: Path, save: Save, expected_original: bytes | None = None) -
         raise SaveError(
             tr("errors.write_save", path=path, error=exc, backup=backup)
         ) from exc
+    _prune_backups(path, backup, backup_limit)
     return backup
 
 

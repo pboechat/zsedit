@@ -51,6 +51,8 @@
   "errors.unknown_item": "Unknown item: {item}. Use list_items to search.",
   "errors.write_save": "Could not write {path}: {error}. Backup: {backup}",
   "help.description": "ZERO Sievert save editor",
+  "help.backup_limit": "backups to retain per save (default: 20; 0 keeps all)",
+  "warnings.backup_cleanup": "The save was written, but some old backups could not be removed: {error}",
   "help.add_item": "add one or more items",
   "help.amount": "new amount of money",
   "help.chest_index": "stash page number (default: 0)",
