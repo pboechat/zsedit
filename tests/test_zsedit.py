@@ -16,7 +16,7 @@ from unittest.mock import patch
 from zsedit.catalog import Catalog
 from zsedit.cli import BANNER, LevelFormatter, main
 from zsedit.i18n import ARGPARSE_KEYS, SUPPORTED_LANGUAGES
-from zsedit.saves import SaveError, add_item, find_saves, write_save
+from zsedit.saves import SaveError, add_item, find_saves, repair, write_save
 from zsedit.vocabulary import ACTION_NAMES
 
 
@@ -213,6 +213,44 @@ class LocalisationTests(unittest.TestCase):
 
 
 class SaveTests(unittest.TestCase):
+    def test_repair_all_saves_status_changes_when_gear_is_healthy(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "save_shared_1.dat"
+            save = sample_save()
+            pre_raid = save["data"]["pre_raid"]
+            pre_raid["Inventory"]["items"][0]["durability"] = 100.0
+            pre_raid["player"] = {
+                "hp": 25.0,
+                "hp_max": 110.0,
+                "energy": 35.0,
+                "thirst": 45.0,
+                "radiation": 30.0,
+            }
+            path.write_text(json.dumps(save))
+            stdout = StringIO()
+            with (
+                redirect_stdout(stdout),
+                patch("zsedit.cli.running_game", return_value=False),
+            ):
+                self.assertEqual(main(["repair", "all", "--save-file", str(path)]), 0)
+            player = json.loads(path.read_text())["data"]["pre_raid"]["player"]
+            self.assertEqual(player["hp"], 110.0)
+            self.assertEqual(player["energy"], 100.0)
+            self.assertEqual(player["thirst"], 100.0)
+            self.assertEqual(player["radiation"], 0.0)
+            self.assertIn("health, hunger, thirst", stdout.getvalue())
+            self.assertEqual(len(list(path.parent.glob("*.bak"))), 1)
+
+    def test_radiation_target_only_clears_radiation(self) -> None:
+        save = sample_save()
+        player = {"hp": 25.0, "energy": 35.0, "thirst": 45.0, "radiation": 30.0}
+        save["data"]["pre_raid"]["player"] = player
+        self.assertEqual(repair(save, "radiation"), ["radiation"])
+        self.assertEqual(
+            player, {"hp": 25.0, "energy": 35.0, "thirst": 45.0, "radiation": 0.0}
+        )
+        self.assertEqual(repair(save, "radiation"), [])
+
     def test_discovers_proton_save(self) -> None:
         with (
             tempfile.TemporaryDirectory() as directory,

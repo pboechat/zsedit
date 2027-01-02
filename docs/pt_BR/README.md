@@ -11,14 +11,14 @@ curl -fsSL https://raw.githubusercontent.com/pboechat/zsedit/main/install.sh | b
 zsedit --language pt_BR adicionar_item parafuso 100 lampada 2 --armazenamento bau
 ```
 
-Se já clonou o repositório, execute `bash install.sh` nele. O instalador cria um venv em `~/.local/share/zsedit` e o launcher em `~/.local/bin/zsedit`. Se essa pasta não estiver no `PATH`, execute o launcher pelo caminho completo. Use `ZSEDIT_ARCHIVE_URL` para instalar a partir de outro arquivo de código-fonte.
+Se já clonou o repositório, execute `bash install.sh` nele. O instalador usa `~/zsedit` quando essa pasta existe; caso contrário, usa `~/.local/share/zsedit`. O venv fica em `<root>/.venv`. Use `ZSEDIT_ROOT` para escolher outro root ou `ZSEDIT_ARCHIVE_URL` para instalar de outro arquivo de código-fonte. O launcher fica em `~/.local/bin/zsedit`; se essa pasta não estiver no `PATH`, execute-o pelo caminho completo.
 
 | Ação | Parâmetros | Efeito |
 | --- | --- | --- |
 | `adicionar_item` | `<item> <quantidade> [<item> <quantidade> ...] [--armazenamento bau\|inventario] [--indice-bau N]` | Adiciona um ou mais itens; padrão: `chest_0`. |
 | `definir_dinheiro` | `<valor>` | Define o dinheiro. |
 | `definir_habilidade` | `<habilidade> <nivel>` | Define uma habilidade; `dmr` é um alias. |
-| `reparar` | `[tudo\|armas\|armadura]` | Repara equipamento equipado. |
+| `reparar` | `[tudo\|armas\|armadura\|vida\|necessidades\|radiacao]` | Restaura equipamento, vida, fome e sede; remove radiação. `tudo` inclui todos os alvos. |
 | `mostrar` | — | Mostra um resumo do save. |
 | `listar_itens` | `[busca]` | Procura IDs e aliases de itens. |
 | `listar_saves` | — | Lista os saves encontrados. |

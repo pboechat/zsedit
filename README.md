@@ -11,14 +11,14 @@ curl -fsSL https://raw.githubusercontent.com/pboechat/zsedit/main/install.sh | b
 zsedit add_item screw_nut 100 bulb 2 --storage chest
 ```
 
-From a checkout, run `bash install.sh`. The installer creates a virtual environment under `~/.local/share/zsedit` and a launcher at `~/.local/bin/zsedit`. If that directory is not on your `PATH`, run the launcher by its full path. Set `ZSEDIT_ARCHIVE_URL` to install from a different source archive.
+From a checkout, run `bash install.sh`. The installer uses `~/zsedit` when it exists, otherwise `~/.local/share/zsedit`; the virtual environment is created as `<root>/.venv`. Set `ZSEDIT_ROOT` to choose another root, or `ZSEDIT_ARCHIVE_URL` to install from a different source archive. The launcher is placed at `~/.local/bin/zsedit`; if that directory is not on your `PATH`, run it by its full path.
 
 | Action | Parameters | Effect |
 | --- | --- | --- |
 | `add_item` | `<item> <quantity> [<item> <quantity> ...] [--storage chest\|inventory] [--chest-index N]` | Adds one or more items; defaults to `chest_0`. |
 | `set_money` | `<amount>` | Sets player money. |
 | `set_skill` | `<skill> <level>` | Sets a skill; `dmr` is an alias. |
-| `repair` | `[all\|weapons\|armor]` | Repairs equipped gear. |
+| `repair` | `[all\|weapons\|armor\|health\|needs\|radiation]` | Restores gear, health, hunger and thirst; clears radiation. `all` includes every target. |
 | `show` | — | Shows a save summary. |
 | `list_items` | `[query]` | Searches item IDs and aliases. |
 | `list_saves` | — | Lists detected saves. |

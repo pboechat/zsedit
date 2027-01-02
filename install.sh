@@ -2,7 +2,8 @@
 set -Eeuo pipefail
 
 archive_url="${ZSEDIT_ARCHIVE_URL:-https://github.com/pboechat/zsedit/archive/refs/heads/main.tar.gz}"
-install_dir="${ZSEDIT_INSTALL_DIR:-${XDG_DATA_HOME:-$HOME/.local/share}/zsedit}"
+root_override="${ZSEDIT_ROOT:-${ZSEDIT_INSTALL_DIR:-}}"
+default_root="${XDG_DATA_HOME:-$HOME/.local/share}/zsedit"
 bin_dir="${ZSEDIT_BIN_DIR:-$HOME/.local/bin}"
 work_dir=""
 launcher_tmp=""
@@ -52,6 +53,18 @@ if [[ -n "${BASH_SOURCE[0]:-}" && -f "${BASH_SOURCE[0]}" ]]; then
     fi
 fi
 
+if [[ -z "$source_dir" && -f "$HOME/zsedit/pyproject.toml" && -d "$HOME/zsedit/src/zsedit" ]]; then
+    source_dir="$(cd -- "$HOME/zsedit" && pwd -P)"
+fi
+
+if [[ -n "$root_override" ]]; then
+    install_root="$root_override"
+elif [[ -n "$source_dir" && "${source_dir}" == "$HOME/zsedit" ]]; then
+    install_root="$source_dir"
+else
+    install_root="$default_root"
+fi
+
 if [[ -z "$source_dir" ]]; then
     command -v tar >/dev/null 2>&1 || fail 'tar is required to extract the source archive.'
     work_dir="$(mktemp -d)"
@@ -72,10 +85,14 @@ if [[ -z "$source_dir" ]]; then
     [[ -f "$source_dir/pyproject.toml" ]] || fail 'The archive does not contain zsedit.'
 fi
 
-mkdir -p -- "$install_dir" "$bin_dir"
-install_dir="$(cd -- "$install_dir" && pwd -P)"
+mkdir -p -- "$install_root" "$bin_dir"
+install_root="$(cd -- "$install_root" && pwd -P)"
 bin_dir="$(cd -- "$bin_dir" && pwd -P)"
-venv_dir="$install_dir/venv"
+if [[ "$(cd -- "$source_dir" && pwd -P)" != "$install_root" ]]; then
+    cp -a "$source_dir"/. "$install_root"/
+    source_dir="$install_root"
+fi
+venv_dir="$install_root/.venv"
 launcher="$bin_dir/zsedit"
 
 if [[ -e "$launcher" ]] && ! grep -q '^# Installed by zsedit/install.sh$' "$launcher"; then
@@ -90,8 +107,32 @@ fi
     || fail 'Could not install zsedit into the virtual environment.'
 
 launcher_tmp="$(mktemp "$bin_dir/.zsedit.XXXXXX")"
-printf '#!/usr/bin/env bash\n# Installed by zsedit/install.sh\nexec %q "$@"\n' \
-    "$venv_dir/bin/zsedit" > "$launcher_tmp"
+cat > "$launcher_tmp" <<EOF
+#!/usr/bin/env bash
+# Installed by zsedit/install.sh
+set -Eeuo pipefail
+venv_dir=$(printf '%q' "$venv_dir")
+source_root=$(printf '%q' "$install_root")
+source_version=""
+if [[ -f "\$source_root/pyproject.toml" ]]; then
+    source_version="\$(
+        "\$venv_dir/bin/python" -c 'import pathlib, tomllib, sys; p = pathlib.Path(sys.argv[1]); print(tomllib.loads(p.read_text())["project"]["version"])' "\$source_root/pyproject.toml" 2>/dev/null || true
+    )"
+fi
+installed_version="\$("\$venv_dir/bin/python" -c 'import zsedit; print(zsedit.__version__)' 2>/dev/null || true)"
+source_mtime="\$(find "\$source_root/src" "\$source_root/pyproject.toml" -type f -printf '%T@\n' 2>/dev/null | sort -nr | head -n1)"
+installed_mtime="\$(find "\$venv_dir/lib" -path '*/site-packages/zsedit/*' -type f -printf '%T@\n' 2>/dev/null | sort -nr | head -n1)"
+needs_install=0
+if [[ -n "\$source_version" && "\$source_version" != "\$installed_version" ]]; then
+    needs_install=1
+elif [[ -n "\$source_mtime" && -n "\$installed_mtime" && \$(awk "BEGIN { print (\$source_mtime > \$installed_mtime) }") -eq 1 ]]; then
+    needs_install=1
+fi
+if [[ "\$needs_install" -eq 1 ]]; then
+    "\$venv_dir/bin/python" -m pip install --disable-pip-version-check --upgrade "\$source_root" >&2
+fi
+exec "\$venv_dir/bin/zsedit" "\$@"
+EOF
 chmod 755 "$launcher_tmp"
 mv -f -- "$launcher_tmp" "$launcher"
 launcher_tmp=""

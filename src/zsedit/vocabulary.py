@@ -31,8 +31,22 @@ STORAGE_NAMES: dict[str, dict[str, str]] = {
 }
 
 REPAIR_NAMES: dict[str, dict[str, str]] = {
-    "en_GB": {"all": "all", "weapons": "weapons", "armor": "armor"},
-    "pt_BR": {"tudo": "all", "armas": "weapons", "armadura": "armor"},
+    "en_GB": {
+        "all": "all",
+        "weapons": "weapons",
+        "armor": "armor",
+        "health": "health",
+        "needs": "needs",
+        "radiation": "radiation",
+    },
+    "pt_BR": {
+        "tudo": "all",
+        "armas": "weapons",
+        "armadura": "armor",
+        "vida": "health",
+        "necessidades": "needs",
+        "radiacao": "radiation",
+    },
 }
 
 SKILL_NAMES: dict[str, dict[str, str]] = {

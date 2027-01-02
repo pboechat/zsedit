@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 from typing import Sequence
 
+from zsedit import __version__
 from zsedit.catalog import Catalog, CatalogError, ItemDefinition
 from zsedit.i18n import (
     SUPPORTED_LANGUAGES,
@@ -51,6 +52,7 @@ BANNER = """\
   ███   ███████ █████   ██   ██ ██    ██
  ███         ██ ██      ██   ██ ██    ██
 ███████ ███████ ███████ ██████  ██    ██"""
+VERSION_LINE = "zsedit {version}"
 LOGGER = logging.getLogger("zsedit")
 LEVEL_COLOURS = {
     logging.DEBUG: "\x1b[34m",
@@ -295,6 +297,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     try:
         if sys.stdout.isatty() or any(arg in ("-h", "--help") for arg in arguments):
             LOGGER.info(BANNER)
+            LOGGER.info(VERSION_LINE.format(version=__version__))
         args = build_parser().parse_args(arguments)
         try:
             if args.command == "list_saves":

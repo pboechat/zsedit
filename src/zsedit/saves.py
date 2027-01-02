@@ -292,16 +292,34 @@ def set_skill(save: Save, skill_name: str, level: int) -> None:
 
 
 def repair(save: Save, target: str) -> list[str]:
+    changed: list[str] = []
     try:
         items = save["data"]["pre_raid"]["Inventory"]["items"]
     except (KeyError, TypeError) as exc:
         raise SaveError(tr("errors.inventory_not_found")) from exc
+    if target in {"health", "needs", "radiation", "all"}:
+        player = save["data"]["pre_raid"]["player"]
+        if target in {"radiation", "all"} and float(player["radiation"]) != 0.0:
+            player["radiation"] = 0.0
+            changed.append("radiation")
+        if target in {"health", "all"}:
+            maximum = float(player["hp_max"])
+            if float(player["hp"]) < maximum:
+                player["hp"] = maximum
+                changed.append("health")
+        if target in {"needs", "all"}:
+            # ZERO Sievert stores hunger as `energy`; both needs use a 0–100 scale.
+            for field, label in (("energy", "hunger"), ("thirst", "thirst")):
+                if float(player[field]) < 100.0:
+                    player[field] = 100.0
+                    changed.append(label)
+        if target != "all":
+            return changed
     placements = {
         "weapons": {"weapon slot 1", "weapon slot 2"},
         "armor": {"armor slot"},
         "all": {"weapon slot 1", "weapon slot 2", "armor slot"},
     }[target]
-    changed: list[str] = []
     for item in items:
         if (
             item.get("placement") in placements
